@@ -23,6 +23,26 @@ $$\frac{x - 2}{5 - 2}$$
 
 (Again, we start with our "zero case": "How can we get a zero when we need a zero?")
 
+The formula behind this is simple.
+
+5 is the number that gives us a 1. 2 is the number that gives us a 0.
+
+We'll refer to 5 as "onegiver" and 2 as our "zerogiver".
+
+$$\frac{x - zerogiver}{onegiver - zerogiver}$$
+
+And we can switch the order so that our x is on the right:
+
+$$\frac{-zerogiver + x}{-zerogiver + onegiver}$$
+
+(because, remember, polynomials are easier to work with when x appears on the right)
+
+And can be split into 
+
+$$\frac{-zerogiver}{-zerogiver + onegiver} + \frac{x}{-zerogiver + onegiver}$$
+
+So, getting back to our situation where we're using 5 and 2...
+
 Let's make it a polynomial:
 
 $$\frac{-2}{3} + \frac{x}{3}$$
