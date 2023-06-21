@@ -147,7 +147,7 @@ We're putting the "mx" part later instead of earlier, but that's a trivial chang
 
 And common sense will tell you that a formula including two points has to be a line.
 
-(Assuming it's a continuous function, of course -- meaning that it doesn't have weird gaps. Also, exponents other than 1 will make a line bend, but we're dealing with vanilla x here, which is just x raised to the power of 1, so: no bending here.)
+(Assuming it's a continuous function, of course -- meaning that it doesn't have weird gaps.)
 
 Of course, a line also includes all the points *between* those two points, and extends beyond those two points on either side as well.
 
