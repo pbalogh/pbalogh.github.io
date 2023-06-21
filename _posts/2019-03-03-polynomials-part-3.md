@@ -163,7 +163,7 @@ What if someone added a point to our set that *isn't* on that line? What if they
 
 Obviously no straight line can handle that. What we need in this case is a *curve*.
 
-y = mx + b is a polynomial that has $$\mathrm{x}^1 in it. Because the biggest exponent in it is 1, we call it a "first degree polynomial." And it's a line.
+y = mx + b is a polynomial that has $$\mathrm{x}^1$$ in it. Because the biggest exponent in it is 1, we call it a "first degree polynomial." And it's a line.
 
 For a polynomial to curve, it needs to be a degree 2 (or higher!) polynomial. 
 
