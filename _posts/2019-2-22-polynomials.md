@@ -209,4 +209,4 @@ $$(2 - 5)$$
 
 There they are -- both of them in the same place.
 
-[Part Two](2019-03-02-polynomials-part-2.md)
+[Part Two](https://pbalogh.github.io/polynomials-part-2/)
