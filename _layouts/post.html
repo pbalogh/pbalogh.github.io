@@ -4,6 +4,7 @@ layout: default
 
 <article class="post">
   <h1>{{ page.title }}</h1>
+  {% if page.intro %}<p class="post-intro">{{ page.intro }}</p>{% endif %}
 
   <div class="entry">
     {{ content }}
@@ -12,6 +13,15 @@ layout: default
   <div class="date">
     Written on {{ page.date | date: "%B %e, %Y" }}
   </div>
+
+  <nav class="post-navigation" aria-label="Post navigation">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title | escape }}</a>
+    {% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title | escape }}</a>
+    {% endif %}
+  </nav>
 
   {% include disqus.html %}
 </article>

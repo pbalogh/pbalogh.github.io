@@ -2,6 +2,8 @@
 published: true
 layout: post
 title: 'Polynomials, Part 2'
+intro: On points, polynomials, and combining functions.
+series: Polynomials
 ---
 ## Get to the Point
 

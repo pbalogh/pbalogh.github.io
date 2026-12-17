@@ -2,6 +2,8 @@
 published: true
 layout: post
 title: 'Polynomials, Part 3'
+intro: Continuing the four steps from Part 2.
+series: Polynomials
 ---
 ## Following the Four Steps
 

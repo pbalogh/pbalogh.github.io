@@ -3,17 +3,45 @@ layout: default
 published: true
 ---
 
-"posts">
-  {% for post in site.posts %}
-    <article class="post">
+<section class="home-intro">
+  <p class="eyebrow">A reading notebook</p>
+  <h1>Working through the math, one note at a time.</h1>
+  <p>I'm Peter Balogh. I'm working through Jeremy Kun's <em>A Programmer's Introduction to Mathematics</em> and writing these notes to make sense of the ideas as I go.</p>
+</section>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-      <div class="entry">
-        {{ post.excerpt }}
-      </div>
-
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
+<section aria-labelledby="notes-heading">
+  <div class="section-heading">
+    <h2 id="notes-heading">Polynomials</h2>
+    <span>In reading order</span>
+  </div>
+  <ol class="notes-list">
+  {% assign ordered_posts = site.posts | reverse %}
+  {% assign polynomial_posts = ordered_posts | where: "series", "Polynomials" %}
+  {% for post in polynomial_posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <span>{{ post.title | escape }}</span>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </a>
+    </li>
   {% endfor %}
-</div>
+  </ol>
+</section>
+
+<section class="other-posts" aria-labelledby="other-posts-heading">
+  <div class="section-heading">
+    <h2 id="other-posts-heading">Other posts</h2>
+  </div>
+  <ul class="notes-list">
+  {% for post in ordered_posts %}
+    {% unless post.series == "Polynomials" %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <span>{{ post.title | escape }}</span>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </a>
+    </li>
+    {% endunless %}
+  {% endfor %}
+  </ul>
+</section>

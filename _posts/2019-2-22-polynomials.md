@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Polynomials
+intro: A walkthrough of polynomials from Jeremy Kun's book.
+series: Polynomials
 published: true
 ---
 My goal with this post is to get you to say this as often as possible:
