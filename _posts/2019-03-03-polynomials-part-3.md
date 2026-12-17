@@ -445,7 +445,9 @@ The question is: what changes when you have exponents like $$\mathrm{x}^2$$ in y
 
 ## Lines vs curves
 
-1 point -- a lot of different lines can pass through it. A line is a polynomial of degree 1, which is a fancy way of saying there's an x in it but nothing above that -- no x^2, no x^3, etc.
+One point, lots of different lines can pass through it. Why are we talking about lines? Because we're looking for a polynomial whose graph passes through the points we care about, and a straight line is a good place to start.
+
+A non-horizontal line is the graph of a polynomial of degree 1, which is a fancy way of saying there's an x in it but nothing above that, no x^2, no x^3, etc. A horizontal line comes from a constant polynomial.
 
 In fact, you probably were taught the formula for a line: $$y = mx + b$$
 
