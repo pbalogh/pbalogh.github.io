@@ -9,15 +9,18 @@ published: true
   <p>I'm Peter Balogh. I'm working through Jeremy Kun's <em>A Programmer's Introduction to Mathematics</em> and writing these notes to make sense of the ideas as I go.</p>
 </section>
 
-<section aria-labelledby="notes-heading">
+{% assign ordered_posts = site.posts | reverse %}
+{% assign series_names = ordered_posts | map: "series" | uniq %}
+{% for series_name in series_names %}
+{% if series_name %}
+<section class="note-series" aria-labelledby="{{ series_name | slugify }}-heading">
   <div class="section-heading">
-    <h2 id="notes-heading">Polynomials</h2>
+    <h2 id="{{ series_name | slugify }}-heading">{{ series_name | escape }}</h2>
     <span>In reading order</span>
   </div>
   <ol class="notes-list">
-  {% assign ordered_posts = site.posts | reverse %}
-  {% assign polynomial_posts = ordered_posts | where: "series", "Polynomials" %}
-  {% for post in polynomial_posts %}
+  {% assign series_posts = ordered_posts | where: "series", series_name %}
+  {% for post in series_posts %}
     <li>
       <a href="{{ post.url | relative_url }}">
         <span>{{ post.title | escape }}</span>
@@ -27,6 +30,8 @@ published: true
   {% endfor %}
   </ol>
 </section>
+{% endif %}
+{% endfor %}
 
 <section class="other-posts" aria-labelledby="other-posts-heading">
   <div class="section-heading">
@@ -34,7 +39,7 @@ published: true
   </div>
   <ul class="notes-list">
   {% for post in ordered_posts %}
-    {% unless post.series == "Polynomials" %}
+    {% unless post.series %}
     <li>
       <a href="{{ post.url | relative_url }}">
         <span>{{ post.title | escape }}</span>
