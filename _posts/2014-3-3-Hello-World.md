@@ -2,6 +2,7 @@
 layout: post
 title: You're up and running!
 intro: The original Jekyll Now starter post.
+book: false
 ---
 
 Next you can update your site name, avatar and other options using the _config.yml file in the root of your repository (shown below).

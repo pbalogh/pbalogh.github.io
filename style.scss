@@ -376,8 +376,14 @@ pre {
 }
 
 .home-intro { margin-bottom: 4rem; }
-.note-series + .note-series { margin-top: 3rem; }
-.other-posts { margin-top: 3rem; }
+.recent-notes { margin-top: 3rem; }
+.book-directory-intro { color: #596a64; font-size: 1.1em; }
+.book-entry + .book-entry { border-top: 1px solid #cbd4cc; margin-top: 4rem; padding-top: 1rem; }
+.book-heading h2 { margin-bottom: .2rem; }
+.book-author { color: #596a64; font: .9rem $helveticaNeue; margin-top: 0; }
+.book-section + .book-section { margin-top: 2rem; }
+.book-section .section-heading h3 { margin: 0; }
+.home-books-link a { font-family: $helveticaNeue; font-weight: 600; }
 .home-intro h1 { font-size: 2.5rem; letter-spacing: -.035em; margin: .45em 0; }
 .eyebrow {
   color: #176253;

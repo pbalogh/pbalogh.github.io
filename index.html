@@ -6,21 +6,17 @@ published: true
 <section class="home-intro">
   <p class="eyebrow">A reading notebook</p>
   <h1>Working through the math, one note at a time.</h1>
-  <p>I'm Peter Balogh. I'm working through Jeremy Kun's <em>A Programmer's Introduction to Mathematics</em> and writing these notes to make sense of the ideas as I go.</p>
+  <p>I'm working through mathematics books and writing notes to make sense of the ideas as I go.</p>
+  <p class="home-books-link"><a href="{{ '/books/' | relative_url }}">Browse the book notes, organized by section</a></p>
 </section>
 
-{% assign ordered_posts = site.posts | reverse %}
-{% assign series_names = ordered_posts | map: "series" | uniq %}
-{% for series_name in series_names %}
-{% if series_name %}
-<section class="note-series" aria-labelledby="{{ series_name | slugify }}-heading">
+<section class="recent-notes" aria-labelledby="recent-notes-heading">
   <div class="section-heading">
-    <h2 id="{{ series_name | slugify }}-heading">{{ series_name | escape }}</h2>
-    <span>In reading order</span>
+    <h2 id="recent-notes-heading">Recent notes</h2>
+    <span>Newest first</span>
   </div>
   <ol class="notes-list">
-  {% assign series_posts = ordered_posts | where: "series", series_name %}
-  {% for post in series_posts %}
+  {% for post in site.posts limit:8 %}
     <li>
       <a href="{{ post.url | relative_url }}">
         <span>{{ post.title | escape }}</span>
@@ -29,24 +25,4 @@ published: true
     </li>
   {% endfor %}
   </ol>
-</section>
-{% endif %}
-{% endfor %}
-
-<section class="other-posts" aria-labelledby="other-posts-heading">
-  <div class="section-heading">
-    <h2 id="other-posts-heading">Other posts</h2>
-  </div>
-  <ul class="notes-list">
-  {% for post in ordered_posts %}
-    {% unless post.series %}
-    <li>
-      <a href="{{ post.url | relative_url }}">
-        <span>{{ post.title | escape }}</span>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-      </a>
-    </li>
-    {% endunless %}
-  {% endfor %}
-  </ul>
 </section>

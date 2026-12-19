@@ -6,7 +6,7 @@
 name: Math Notes
 
 # Short bio or description (displayed in the header)
-description: Notes on A Programmer's Introduction to Mathematics
+description: Math books, translated into Humanspeak
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar:
@@ -54,6 +54,13 @@ baseurl: ""
 #
 
 permalink: /:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      book: programmers-introduction-to-mathematics
 
 # The release of Jekyll Now that you're using
 version: v1.2.0
