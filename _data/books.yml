@@ -26,6 +26,24 @@
       series: Groups
     - title: Appendices
       series: Appendices
+- id: category-theory-for-the-sciences
+  title: "Category Theory for the Sciences"
+  author: David I. Spivak
+  sections:
+    - title: Introduction
+      series: Introduction
+    - title: The Category of Sets
+      series: The Category of Sets
+    - title: Fundamental Considerations in Set
+      series: Fundamental Considerations in Set
+    - title: Categories and Functors, Without Admitting It
+      series: Categories and Functors, Without Admitting It
+    - title: Basic Category Theory
+      series: Basic Category Theory
+    - title: Fundamental Considerations of Categories
+      series: Fundamental Considerations of Categories
+    - title: Categories at Work
+      series: Categories at Work
 - id: conceptual-mathematics
   title: "Conceptual Mathematics: A First Introduction to Categories"
   author: F. William Lawvere and Stephen H. Schanuel
