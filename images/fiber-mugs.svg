@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Mugs, jobs, and fibers</title>
+  <desc id="description">Striped and plain mugs both point to tea, so they share the tea fiber. The spotted mug points to coffee. No mug points to pencils, so its fiber is empty.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#536b60"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="518" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="34" y="42" font-size="24" font-weight="700">Follow the arrows backwards</text>
+    <text x="35" y="72" font-size="16" fill="#526b60">Each fiber is a bucket of inputs with the same output.</text>
+    <text x="43" y="102" font-size="14" font-weight="700" letter-spacing="1">INPUTS: MUGS</text>
+    <text x="584" y="102" font-size="14" font-weight="700" letter-spacing="1">OUTPUTS: JOBS</text>
+
+    <rect x="28" y="116" width="272" height="180" rx="18" fill="#eaf3e9" stroke="#a9c5ae" stroke-width="2"/>
+    <text x="48" y="143" font-size="15" font-weight="700" fill="#376448">TEA FIBER</text>
+    <rect x="28" y="310" width="272" height="94" rx="18" fill="#f3ede3" stroke="#ccb89e" stroke-width="2"/>
+    <text x="48" y="337" font-size="15" font-weight="700" fill="#73583c">COFFEE FIBER</text>
+    <rect x="28" y="418" width="272" height="74" rx="18" fill="#f6f5f0" stroke="#c7ccc5" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="48" y="445" font-size="15" font-weight="700" fill="#58695f">PENCILS FIBER</text>
+    <text x="48" y="473" font-size="17" fill="#58695f">Empty, no mugs!</text>
+
+    <g stroke="#536b60" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+      <path d="M267 179 C375 179 449 194 574 207"/>
+      <path d="M267 251 C375 251 449 226 574 216"/>
+      <path d="M267 367 C370 367 468 365 574 365"/>
+    </g>
+
+    <g stroke="#31594a" stroke-width="2.5">
+      <path d="M88 162 h12 a11 11 0 0 1 0 22 H88" fill="none"/>
+      <path d="M49 159 h43 v25 a9 9 0 0 1 -9 9 H58 a9 9 0 0 1 -9 -9 Z" fill="#fffdf7"/>
+      <path d="M57 161 v29 M68 161 v31 M79 161 v31" fill="none" stroke="#559578" stroke-width="3"/>
+      <path d="M88 234 h12 a11 11 0 0 1 0 22 H88" fill="none"/>
+      <path d="M49 231 h43 v25 a9 9 0 0 1 -9 9 H58 a9 9 0 0 1 -9 -9 Z" fill="#dbeaf3"/>
+      <path d="M88 350 h12 a11 11 0 0 1 0 22 H88" fill="none"/>
+      <path d="M49 347 h43 v25 a9 9 0 0 1 -9 9 H58 a9 9 0 0 1 -9 -9 Z" fill="#fffdf7"/>
+    </g>
+    <g fill="#bf7c54">
+      <circle cx="60" cy="358" r="3"/><circle cx="76" cy="355" r="3"/><circle cx="70" cy="370" r="3"/><circle cx="83" cy="369" r="3"/>
+    </g>
+    <g font-size="20" font-weight="600">
+      <text x="121" y="184">striped</text>
+      <text x="121" y="256">plain</text>
+      <text x="121" y="372">spotted</text>
+    </g>
+
+    <rect x="578" y="181" width="180" height="62" rx="31" fill="#dceee0" stroke="#87ae8d" stroke-width="2"/>
+    <rect x="578" y="334" width="180" height="62" rx="31" fill="#eee2d0" stroke="#bd9e7d" stroke-width="2"/>
+    <rect x="578" y="424" width="180" height="62" rx="31" fill="#f0f0eb" stroke="#c1c9c1" stroke-width="2"/>
+    <g text-anchor="middle" font-size="22" font-weight="700">
+      <text x="668" y="220">tea</text>
+      <text x="668" y="373">coffee</text>
+      <text x="668" y="463">pencils</text>
+    </g>
+  </g>
+</svg>

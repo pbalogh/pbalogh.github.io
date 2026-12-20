@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">A local product picture of a fiber bundle</title>
+  <desc id="description">A shaded rectangle represents a base interval U paired with an interval F. Three vertical line segments are highlighted as example fibers. Dashed arrows show each entire highlighted segment projecting to its corresponding point on the base interval below.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6b8273"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="518" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="34" y="42" font-size="24" font-weight="700">A local glimpse of a fiber bundle</text>
+    <text x="35" y="72" font-size="16" fill="#526b60">A patch of the base, paired with the same kind of fiber.</text>
+
+    <text x="145" y="126" font-size="17" font-weight="700" fill="#376448">PRODUCT PATCH: U × F</text>
+    <rect x="140" y="140" width="520" height="170" rx="8" fill="#eaf3e9" stroke="#a9c5ae" stroke-width="2"/>
+    <g stroke="#c8ddc9" stroke-width="1">
+      <path d="M140 183 H660 M140 225 H660 M140 268 H660"/>
+      <path d="M183 140 V310 M315 140 V310 M485 140 V310 M617 140 V310"/>
+    </g>
+    <g stroke="#448a69" stroke-width="5" stroke-linecap="round">
+      <path d="M230 143 V307 M400 143 V307 M570 143 V307"/>
+    </g>
+    <g fill="#315e49">
+      <circle cx="230" cy="143" r="5"/><circle cx="230" cy="307" r="5"/>
+      <circle cx="400" cy="143" r="5"/><circle cx="400" cy="307" r="5"/>
+      <circle cx="570" cy="143" r="5"/><circle cx="570" cy="307" r="5"/>
+    </g>
+    <path d="M119 143 h-9 v164 h9" fill="none" stroke="#536b60" stroke-width="2.5"/>
+    <text x="80" y="231" font-size="20" font-weight="700" fill="#376448">F</text>
+    <text x="674" y="200" font-size="16" fill="#526b60">Highlighted</text>
+    <text x="674" y="223" font-size="16" fill="#526b60">vertical lines</text>
+    <text x="674" y="246" font-size="16" fill="#526b60">are fibers.</text>
+
+    <g stroke="#6b8273" stroke-width="2.5" stroke-dasharray="6 6" fill="none" marker-end="url(#arrow)">
+      <path d="M230 320 V421"/>
+      <path d="M400 320 V421"/>
+      <path d="M570 320 V421"/>
+    </g>
+    <text x="417" y="375" font-size="15" fill="#526b60">projection</text>
+
+    <path d="M140 433 H660" fill="none" stroke="#73583c" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#73583c">
+      <circle cx="230" cy="433" r="7"/><circle cx="400" cy="433" r="7"/><circle cx="570" cy="433" r="7"/>
+    </g>
+    <text x="140" y="472" font-size="18" font-weight="700" fill="#73583c">BASE PATCH: U</text>
+    <text x="362" y="472" font-size="16" fill="#526b60">Each whole fiber maps to its point.</text>
+  </g>
+</svg>

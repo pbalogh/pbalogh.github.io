@@ -14,12 +14,30 @@ layout: default
     Written on {{ page.date | date: "%B %e, %Y" }}
   </div>
 
-  <nav class="post-navigation" aria-label="Post navigation">
-    {% if page.previous %}
-      <a href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title | escape }}</a>
+  {% assign ordered_book_posts = site.posts | where: "book", page.book | sort: "date" %}
+  {% assign previous_book_post = nil %}
+  {% assign next_book_post = nil %}
+  {% for post in ordered_book_posts %}
+    {% if post.url == page.url %}
+      {% assign post_index = forloop.index0 %}
+      {% unless forloop.first %}
+        {% assign previous_index = post_index | minus: 1 %}
+        {% assign previous_book_post = ordered_book_posts[previous_index] %}
+      {% endunless %}
+      {% unless forloop.last %}
+        {% assign next_index = post_index | plus: 1 %}
+        {% assign next_book_post = ordered_book_posts[next_index] %}
+      {% endunless %}
+      {% break %}
     {% endif %}
-    {% if page.next %}
-      <a href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title | escape }}</a>
+  {% endfor %}
+
+  <nav class="post-navigation" aria-label="Post navigation">
+    {% if previous_book_post %}
+      <a href="{{ previous_book_post.url | relative_url }}"><span>Previous</span>{{ previous_book_post.title | escape }}</a>
+    {% endif %}
+    {% if next_book_post %}
+      <a href="{{ next_book_post.url | relative_url }}"><span>Next</span>{{ next_book_post.title | escape }}</a>
     {% endif %}
   </nav>
 

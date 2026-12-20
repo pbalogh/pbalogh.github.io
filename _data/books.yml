@@ -26,3 +26,15 @@
       series: Groups
     - title: Appendices
       series: Appendices
+- id: conceptual-mathematics
+  title: "Conceptual Mathematics: A First Introduction to Categories"
+  author: F. William Lawvere and Stephen H. Schanuel
+  sections:
+    - title: Getting Started
+      series: Getting Started
+    - title: Preview
+      series: Conceptual Mathematics Preview
+    - title: "Part I: The category of sets"
+      series: Conceptual Mathematics Part I
+    - title: "Part II: The algebra of composition"
+      series: Conceptual Mathematics Part II
