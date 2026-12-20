@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Finding a point on the rim</title>
+  <desc id="description">Two disks illustrate the construction for individual inputs. A dashed line joins f(x) to x. For an interior x, an arrow continues away from f(x) to r(x) on the rim. For an x on the rim, r(x) is x itself.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#448a69"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="498" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="34" y="42" font-size="24" font-weight="700">Walk away from f(x), toward the rim</text>
+    <text x="35" y="72" font-size="16" fill="#526b60">Two possible positions for x, considered one at a time.</text>
+
+    <text x="200" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#376448">x INSIDE THE DISK</text>
+    <text x="600" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#376448">x ALREADY ON THE RIM</text>
+    <circle cx="200" cy="265" r="110" fill="#eaf3e9" stroke="#87ae8d" stroke-width="3"/>
+    <circle cx="600" cy="265" r="110" fill="#eaf3e9" stroke="#87ae8d" stroke-width="3"/>
+
+    <path d="M158 294 L215 255" fill="none" stroke="#73583c" stroke-width="3" stroke-dasharray="6 5"/>
+    <path d="M215 255 L282 209" fill="none" stroke="#448a69" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <circle cx="158" cy="294" r="6" fill="#73583c"/>
+    <circle cx="215" cy="255" r="6" fill="#263e35"/>
+    <circle cx="290.91" cy="203.06" r="7" fill="#448a69"/>
+    <text x="115" y="320" font-size="19" font-weight="600" fill="#73583c">f(x)</text>
+    <text x="211" y="242" font-size="19" font-weight="700">x</text>
+    <text x="302" y="202" font-size="19" font-weight="700" fill="#376448">r(x)</text>
+
+    <path d="M555 300 L688 199" fill="none" stroke="#73583c" stroke-width="3" stroke-dasharray="6 5"/>
+    <circle cx="555" cy="300" r="6" fill="#73583c"/>
+    <circle cx="688" cy="199" r="7" fill="#448a69"/>
+    <text x="511" y="326" font-size="19" font-weight="600" fill="#73583c">f(x)</text>
+    <text x="665" y="180" font-size="19" font-weight="700" fill="#376448">x = r(x)</text>
+
+    <text x="200" y="417" text-anchor="middle" font-size="16" fill="#526b60">Continue from x to the rim.</text>
+    <text x="600" y="417" text-anchor="middle" font-size="16" fill="#526b60">Already there, no travel needed.</text>
+    <text x="400" y="462" text-anchor="middle" font-size="16" fill="#526b60">The dashed line sets the direction; the green point is the result.</text>
+  </g>
+</svg>

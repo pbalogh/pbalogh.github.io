@@ -10,7 +10,7 @@ permalink: /conceptual-mathematics/coordinates/
 
 **Read alongside:** Session 7, printed pages 86–90, of the second edition of *Conceptual Mathematics*.
 
-If naming can repeat or skip things, an isomorphism is a particularly tidy naming scheme: every object gets exactly one name, and every name identifies exactly one object.
+A naming scheme can give the same name to different objects or leave some possible names unused. An isomorphism avoids both: it pairs each object with exactly one name and each name with exactly one object.
 
 Suppose we want numbers for three desks:
 
