@@ -42,3 +42,7 @@ That type describes some data, not the mathematical guarantees that every listed
 A **diagram** is a collection of objects and maps arranged according to a shape. For example, a family with two parent maps has one set of people and two endomaps; a map between two such diagrams must commute with *both* parent maps. The same principle handles a state machine, a graph, or another pattern: choose the structure first, then ask which functions preserve it.
 
 The point isn't that every structured set is secretly the same thing. It's that categories let us keep asking the same questions while changing what counts as an object and a valid map.
+
+Suppose two programs represent the same light switch differently: one uses `"off" | "on"`, the other uses `0 | 1`. A translator should do more than return the right *type*: flipping the switch before translating should give the same result as translating first and then flipping.
+
+TypeScript can check the inputs and outputs, but it won't generally prove that this behavioral promise holds. In this example, mathematicians call a function that keeps the promise a **map** between the two systems. That's not a JavaScript `Map`.
