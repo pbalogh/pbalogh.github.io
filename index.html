@@ -7,22 +7,11 @@ published: true
   <p class="eyebrow">A reading notebook</p>
   <h1>Working through the math, one note at a time.</h1>
   <p>I'm working through mathematics books and writing notes to make sense of the ideas as I go.</p>
-  <p class="home-books-link"><a href="{{ '/books/' | relative_url }}">Browse the book notes, organized by section</a></p>
 </section>
 
-<section class="recent-notes" aria-labelledby="recent-notes-heading">
+<section aria-labelledby="books-heading">
   <div class="section-heading">
-    <h2 id="recent-notes-heading">Recent notes</h2>
-    <span>Newest first</span>
+    <h2 id="books-heading">Books</h2>
   </div>
-  <ol class="notes-list">
-  {% for post in site.posts limit:8 %}
-    <li>
-      <a href="{{ post.url | relative_url }}">
-        <span>{{ post.title | escape }}</span>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-      </a>
-    </li>
-  {% endfor %}
-  </ol>
+  {% include book-list.html %}
 </section>

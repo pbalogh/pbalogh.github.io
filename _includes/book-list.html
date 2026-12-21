@@ -1,0 +1,12 @@
+<ul class="book-list">
+  {% for book in site.data.books %}
+    {% assign book_posts = site.posts | where: "book", book.id %}
+    {% if book_posts.size > 0 %}
+  <li id="{{ book.id | slugify }}-heading">
+    {% capture book_url %}/books/{{ book.id }}/{% endcapture %}
+    <a href="{{ book_url | relative_url }}">{{ book.title | escape }}</a>
+    {% if book.author %}<span class="book-author">by {{ book.author | escape }}</span>{% endif %}
+  </li>
+    {% endif %}
+  {% endfor %}
+</ul>

@@ -1,5 +1,6 @@
 # `series` values connect book sections to the series on posts.
 # Set `book` explicitly in a post when it belongs to a book other than the default in _config.yml.
+# Add a matching page in books/ when adding a book.
 - id: programmers-introduction-to-mathematics
   title: "A Programmer's Introduction to Mathematics"
   author: Jeremy Kun
@@ -64,3 +65,15 @@
       series: Conceptual Mathematics Part V
     - title: Appendices
       series: Conceptual Mathematics Appendices
+- id: abstract-algebra
+  title: "Abstract Algebra: Theory and Applications"
+  author: Thomas W. Judson
+  sections:
+    - title: Getting Started
+      series: Abstract Algebra Getting Started
+    - title: Groups
+      series: Abstract Algebra Groups
+    - title: Cyclic Groups
+      series: Abstract Algebra Cyclic Groups
+    - title: Permutation Groups
+      series: Abstract Algebra Permutations
