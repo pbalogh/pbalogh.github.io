@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
+  <title id="title">A state set and the same set with its next function</title>
+  <desc id="description">The left side lists idle, working, and done as a set. The right side shows the same states with next arrows: idle goes to working, working goes to done, and done loops to itself. The whole structured object includes both the states and the next function.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="418" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="34" y="43" font-size="25" font-weight="700">A set of states, plus the rule for what happens next</text>
+
+    <rect x="30" y="72" width="400" height="230" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <rect x="470" y="72" width="460" height="230" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="230" y="111" font-size="20" font-weight="700" text-anchor="middle">Just the set X</text>
+    <text x="700" y="111" font-size="20" font-weight="700" text-anchor="middle">The pair (X, next)</text>
+
+    <circle cx="110" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <circle cx="230" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <circle cx="350" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <text x="110" y="231" font-size="15" font-weight="700" text-anchor="middle">idle</text>
+    <text x="230" y="231" font-size="14" font-weight="700" text-anchor="middle">working</text>
+    <text x="350" y="231" font-size="15" font-weight="700" text-anchor="middle">done</text>
+
+    <path d="M602 225 H658" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <path d="M752 225 H808" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <path d="M832 185 C817 131 893 131 878 185" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <circle cx="560" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <circle cx="710" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <circle cx="850" cy="225" r="37" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <text x="560" y="231" font-size="15" font-weight="700" text-anchor="middle">idle</text>
+    <text x="710" y="231" font-size="14" font-weight="700" text-anchor="middle">working</text>
+    <text x="850" y="231" font-size="15" font-weight="700" text-anchor="middle">done</text>
+    <text x="630" y="208" font-size="13" font-weight="700" text-anchor="middle" fill="#357356">next</text>
+    <text x="780" y="208" font-size="13" font-weight="700" text-anchor="middle" fill="#357356">next</text>
+    <text x="850" y="143" font-size="13" font-weight="700" text-anchor="middle" fill="#357356">next</text>
+
+    <path d="M50 320 H910" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="480" y="353" font-size="16" font-weight="700" text-anchor="middle">Same states; on the right, the next() rule is part of the object too.</text>
+  </g>
+</svg>

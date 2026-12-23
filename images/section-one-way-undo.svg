@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-labelledby="title description">
+  <title id="title">choose is a section for classify</title>
+  <desc id="description">Starting with red, choose returns red-1 and classify returns red. Starting with blue, choose returns blue-1 and classify returns blue. The note explains that red-2 also classifies as red, so choose cannot recover every original ticket.</desc>
+  <defs>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="468" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="42" font-size="25" font-weight="700">choose is a section for classify</text>
+    <text x="33" y="70" font-size="16" fill="#526b60">classify undoes choose for each color you start with.</text>
+
+    <text x="88" y="122" font-size="16" font-weight="700">start with a color</text>
+    <text x="350" y="122" font-size="16" font-weight="700">ticket chosen by choose</text>
+    <text x="655" y="122" font-size="16" font-weight="700">color after classify</text>
+
+    <path d="M185 200 H340" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+    <path d="M510 200 H645" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#arrow-blue)"/>
+    <path d="M185 310 H340" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+    <path d="M510 310 H645" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#arrow-blue)"/>
+    <text x="233" y="187" font-size="15" font-weight="700" fill="#357356">choose</text>
+    <text x="548" y="187" font-size="15" font-weight="700" fill="#3566a8">classify</text>
+    <text x="233" y="297" font-size="15" font-weight="700" fill="#357356">choose</text>
+    <text x="548" y="297" font-size="15" font-weight="700" fill="#3566a8">classify</text>
+
+    <rect x="75" y="165" width="110" height="70" rx="35" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <rect x="340" y="165" width="170" height="70" rx="14" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <rect x="645" y="165" width="110" height="70" rx="35" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <text x="130" y="208" text-anchor="middle" font-size="19" font-weight="700" fill="#9b4935">red</text>
+    <text x="425" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#9b4935">red-1</text>
+    <text x="700" y="208" text-anchor="middle" font-size="19" font-weight="700" fill="#9b4935">red</text>
+
+    <rect x="75" y="275" width="110" height="70" rx="35" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <rect x="340" y="275" width="170" height="70" rx="14" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <rect x="645" y="275" width="110" height="70" rx="35" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="130" y="318" text-anchor="middle" font-size="19" font-weight="700" fill="#3566a8">blue</text>
+    <text x="425" y="318" text-anchor="middle" font-size="18" font-weight="700" fill="#3566a8">blue-1</text>
+    <text x="700" y="318" text-anchor="middle" font-size="19" font-weight="700" fill="#3566a8">blue</text>
+
+    <path d="M32 378 H848" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="40" y="411" font-size="16" font-weight="700" fill="#9b4935">The limitation:</text>
+    <text x="176" y="411" font-size="16" fill="#526b60">red-2 also classifies as red, but choose always picks red-1.</text>
+    <text x="40" y="439" font-size="16" fill="#526b60">So classify undoes choose for each color, but cannot recover every original ticket.</text>
+  </g>
+</svg>

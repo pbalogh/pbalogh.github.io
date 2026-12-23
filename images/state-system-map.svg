@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="550" viewBox="0 0 1100 550" role="img" aria-labelledby="title description">
+  <title id="title">The map h covers every state in X</title>
+  <desc id="description">The source X states are idle, working, and done. The next map sends idle to working, working to done, and done to itself. Y is the image of the next map, containing working and done. The map h sends idle to working, working to done, and done to done in Y. The target map u sends working to done and keeps done fixed.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="map-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1098" height="548" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="34" y="43" font-size="25" font-weight="700">The map h covers every state in X</text>
+    <text x="35" y="72" font-size="16" fill="#526b60">Y = t(X): all states reached after one or more steps.</text>
+
+    <text x="55" y="194" font-size="17" font-weight="700">Source X</text>
+    <text x="55" y="426" font-size="17" font-weight="700">Image Y</text>
+
+    <path d="M355 188 H485" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <path d="M635 188 H775" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <text x="420" y="163" font-size="16" font-weight="700" text-anchor="middle" fill="#357356">t</text>
+    <text x="705" y="163" font-size="16" font-weight="700" text-anchor="middle" fill="#357356">t</text>
+    <path d="M825 150 C810 98 890 98 875 150" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <text x="850" y="101" font-size="15" font-weight="700" text-anchor="middle" fill="#357356">t</text>
+
+    <path d="M280 226 C295 292 342 342 390 382" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#map-arrow)"/>
+    <path d="M560 226 C620 290 735 332 820 382" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#map-arrow)"/>
+    <path d="M850 226 V382" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#map-arrow)"/>
+    <text x="300" y="315" font-size="16" font-weight="700" fill="#3566a8">h</text>
+    <text x="693" y="306" font-size="16" font-weight="700" fill="#3566a8">h</text>
+    <text x="862" y="307" font-size="16" font-weight="700" fill="#3566a8">h</text>
+
+    <path d="M475 420 H775" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <text x="625" y="393" font-size="16" font-weight="700" text-anchor="middle" fill="#357356">u: t restricted to Y</text>
+    <path d="M925 397 C985 370 985 470 925 443" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow)"/>
+    <text x="974" y="424" font-size="14" font-weight="700" text-anchor="middle" fill="#357356">u</text>
+
+    <rect x="205" y="150" width="150" height="76" rx="22" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <rect x="485" y="150" width="150" height="76" rx="22" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <rect x="775" y="150" width="150" height="76" rx="22" fill="#e8f0ea" stroke="#357356" stroke-width="3"/>
+    <rect x="325" y="382" width="150" height="76" rx="22" fill="#e7eef8" stroke="#3566a8" stroke-width="3"/>
+    <rect x="775" y="382" width="150" height="76" rx="22" fill="#e7eef8" stroke="#3566a8" stroke-width="3"/>
+    <text x="280" y="196" font-size="19" font-weight="700" text-anchor="middle">idle</text>
+    <text x="560" y="196" font-size="19" font-weight="700" text-anchor="middle">working</text>
+    <text x="850" y="196" font-size="19" font-weight="700" text-anchor="middle">done</text>
+    <text x="400" y="427" font-size="18" font-weight="700" text-anchor="middle">working</text>
+    <text x="850" y="427" font-size="18" font-weight="700" text-anchor="middle">done</text>
+
+    <path d="M45 485 H1055" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="550" y="512" font-size="15" font-weight="700" text-anchor="middle">h(idle) = working; h(working) = done; h(done) = done.</text>
+    <text x="550" y="537" font-size="15" font-weight="700" text-anchor="middle">From idle: h(t(idle)) = done = u(h(idle)).</text>
+  </g>
+</svg>

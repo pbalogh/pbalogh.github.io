@@ -33,7 +33,15 @@ For functions between sets, a map with a retraction can't merge two different in
 
 ## A section
 
+*The thing you undo.*
+
 Given $$f:A\to B$$, a **section for** $$f$$ is a map $$s:B\to A$$ satisfying $$f\circ s=1_B$$. Now we start in $$B$$, choose something in $$A$$, and apply `f` to return to our starting point.
+
+Exponentiation and logarithms give a familiar round trip: write a real number as a power of $$e$$, then take its natural logarithm to get the exponent back:
+
+$$\ln(e^x)=x.$$
+
+We all know a logarithm 'undoes' an exponent. That means the natural logarithm is a retraction for exponentiation. To say the same thing from the other direction, exponentiation is a section for the natural logarithm. This pair is especially neat because the reverse trip works too: $$e^{\ln y}=y$$ for $$y>0$$. In general, a section and retraction promise just one round trip, not both.
 
 ```ts
 type Fruit = "apple" | "strawberry" | "blueberry";

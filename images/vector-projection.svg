@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title description">
+  <title id="title">Projecting a vector onto a line</title>
+  <desc id="description">Vector w starts at the origin and ends above a line in the direction of v. A dashed perpendicular drops from the tip of w to the line. The projection is the vector from the origin to the foot of that perpendicular.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#7655a6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="428" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="43" font-size="25" font-weight="700">Projection: the shadow on a line</text>
+    <text x="33" y="72" font-size="16" fill="#526b60">Drop a perpendicular from the tip of w to the line.</text>
+
+    <path d="M85 292 H682" fill="none" stroke="#82968a" stroke-width="3"/>
+    <path d="M120 292 H640" fill="none" stroke="#357356" stroke-width="4" marker-end="url(#arrow-green)"/>
+    <path d="M120 292 L465 118" fill="none" stroke="#3566a8" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+    <path d="M120 292 H465" fill="none" stroke="#7655a6" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+    <path d="M465 118 V292" fill="none" stroke="#526b60" stroke-width="2.5" stroke-dasharray="7 7"/>
+    <path d="M465 268 H441 V292" fill="none" stroke="#526b60" stroke-width="2.5"/>
+
+    <circle cx="120" cy="292" r="5" fill="#263e35"/>
+    <circle cx="465" cy="292" r="6" fill="#7655a6"/>
+    <text x="101" y="322" font-size="17" font-weight="700">O</text>
+    <text x="282" y="188" font-size="21" font-weight="700" fill="#3566a8">w</text>
+    <text x="645" y="285" font-size="19" font-weight="700" fill="#357356">v</text>
+    <text x="262" y="326" font-size="18" font-weight="700" fill="#7655a6">projᵥ(w)</text>
+    <text x="482" y="154" font-size="15" fill="#526b60">tip of w</text>
+    <text x="488" y="259" font-size="15" fill="#526b60">foot of the</text>
+    <text x="488" y="279" font-size="15" fill="#526b60">perpendicular</text>
+    <text x="92" y="378" font-size="16" fill="#526b60">The line spanned by v</text>
+  </g>
+</svg>

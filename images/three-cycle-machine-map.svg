@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850" role="img" aria-labelledby="title description">
+  <title id="title">A three-position clock inside the washing-machine cycle</title>
+  <desc id="description">Two nested triangles show cycles in the same direction. The inner clock's tick map goes from 1 to 2 to 3 and back to 1. The outer washing-machine cycle goes from wash to rinse to spin and back to wash. Orange arrows map 1 to wash, 2 to rinse, and 3 to spin; purple arrows map those three busy states back to the clock. The machine also has a rest state, not shown in the outer triangle, which has no step-preserving map to this clock. Another map in the clock-to-machine direction sends every clock position to rest.</desc>
+  <defs>
+    <marker id="machine-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="clock-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+    <marker id="outward-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#af5635"/>
+    </marker>
+    <marker id="inward-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#704c91"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="848" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="35" y="43" font-size="24" font-weight="700">Two three-state cycles, one inside the other</text>
+    <text x="35" y="71" font-size="16" fill="#526b60">Each clock tick matches one step of the machine's busy cycle.</text>
+
+    <path d="M520 190 L801 589" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#machine-arrow)"/>
+    <path d="M748 620 H252" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#machine-arrow)"/>
+    <path d="M199 589 L480 190" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#machine-arrow)"/>
+    <text x="690" y="378" font-size="16" font-weight="700" fill="#357356">t</text>
+    <text x="500" y="609" font-size="16" font-weight="700" text-anchor="middle" fill="#357356">t</text>
+    <text x="301" y="378" font-size="16" font-weight="700" fill="#357356">t</text>
+
+    <path d="M518 324 L615 475" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#clock-arrow)"/>
+    <path d="M604 500 H396" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#clock-arrow)"/>
+    <path d="M385 475 L482 324" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#clock-arrow)"/>
+    <text x="535" y="405" font-size="15" font-weight="700" text-anchor="middle" fill="#3566a8">tick</text>
+    <text x="500" y="488" font-size="15" font-weight="700" text-anchor="middle" fill="#3566a8">tick</text>
+    <text x="465" y="405" font-size="15" font-weight="700" text-anchor="middle" fill="#3566a8">tick</text>
+
+    <path d="M486 272 V190" fill="none" stroke="#af5635" stroke-width="3" marker-end="url(#outward-arrow)"/>
+    <path d="M514 190 V270" fill="none" stroke="#704c91" stroke-width="3" marker-end="url(#inward-arrow)"/>
+    <path d="M663 510 L778 590" fill="none" stroke="#af5635" stroke-width="3" marker-end="url(#outward-arrow)"/>
+    <path d="M760 590 L654 525" fill="none" stroke="#704c91" stroke-width="3" marker-end="url(#inward-arrow)"/>
+    <path d="M337 510 L222 590" fill="none" stroke="#af5635" stroke-width="3" marker-end="url(#outward-arrow)"/>
+    <path d="M240 590 L346 525" fill="none" stroke="#704c91" stroke-width="3" marker-end="url(#inward-arrow)"/>
+    <text x="468" y="237" font-size="15" font-weight="700" fill="#af5635">f</text>
+    <text x="521" y="237" font-size="15" font-weight="700" fill="#704c91">g</text>
+    <text x="714" y="533" font-size="15" font-weight="700" fill="#af5635">f</text>
+    <text x="710" y="576" font-size="15" font-weight="700" fill="#704c91">g</text>
+    <text x="279" y="533" font-size="15" font-weight="700" fill="#af5635">f</text>
+    <text x="281" y="576" font-size="15" font-weight="700" fill="#704c91">g</text>
+
+    <rect x="430" y="132" width="140" height="56" rx="18" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="750" y="592" width="140" height="56" rx="18" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="110" y="592" width="140" height="56" rx="18" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <text x="500" y="167" font-size="19" font-weight="700" text-anchor="middle">wash</text>
+    <text x="820" y="627" font-size="19" font-weight="700" text-anchor="middle">rinse</text>
+    <text x="180" y="627" font-size="19" font-weight="700" text-anchor="middle">spin</text>
+
+    <circle cx="500" cy="300" r="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <circle cx="635" cy="500" r="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <circle cx="365" cy="500" r="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="500" y="307" font-size="19" font-weight="700" text-anchor="middle">1</text>
+    <text x="635" y="507" font-size="19" font-weight="700" text-anchor="middle">2</text>
+    <text x="365" y="507" font-size="19" font-weight="700" text-anchor="middle">3</text>
+
+    <path d="M40 686 H960" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="48" y="715" font-size="16" font-weight="700" fill="#3566a8">Inner: clock tick (1 → 2 → 3 → 1)</text>
+    <text x="510" y="715" font-size="16" font-weight="700" fill="#357356">Outer: machine's busy cycle</text>
+    <text x="48" y="745" font-size="16" font-weight="700" fill="#af5635">f: clock → machine</text>
+    <text x="510" y="745" font-size="16" font-weight="700" fill="#704c91">g: busy states → clock</text>
+    <text x="48" y="784" font-size="15">The machine's fixed state, rest, is not part of the outer cycle.</text>
+    <text x="48" y="814" font-size="15">Another clock-to-machine map sends 1, 2, and 3 all to rest.</text>
+  </g>
+</svg>

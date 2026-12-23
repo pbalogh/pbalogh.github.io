@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="535" viewBox="0 0 900 535" role="img" aria-labelledby="title description">
+  <title id="title">Comparing squared errors for two candidate lines</title>
+  <desc id="description">The same four data points are shown with a horizontal trial line and the best-fitting line y equals x over 2. Orange perpendicular gaps have a squared total of 70 for the horizontal line and 20 for the best-fit line.</desc>
+  <defs>
+    <marker id="arrow-green" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L11 5.5 L0 11 Z" fill="#357356"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c65a3a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="533" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="42" font-size="25" font-weight="700">Same points, different lines, different scores</text>
+
+    <text x="54" y="91" font-size="19" font-weight="700">Trial line: y = 0</text>
+    <text x="486" y="91" font-size="19" font-weight="700">Best fit: y = x/2</text>
+    <text x="54" y="119" font-size="15" fill="#526b60">Perpendicular gaps to the horizontal line</text>
+    <text x="486" y="119" font-size="15" fill="#526b60">Perpendicular gaps to the sloped line</text>
+
+    <path d="M74 415 H376 M74 415 V139" fill="none" stroke="#82968a" stroke-width="2"/>
+    <path d="M516 415 H818 M516 415 V139" fill="none" stroke="#82968a" stroke-width="2"/>
+    <path d="M74 415 H376" fill="none" stroke="#357356" stroke-width="4"/>
+    <path d="M426 460 L816 265" fill="none" stroke="#357356" stroke-width="4" marker-end="url(#arrow-green)"/>
+
+    <g fill="none" stroke="#c65a3a" stroke-width="2.7" stroke-dasharray="6 5" marker-end="url(#arrow-orange)">
+      <path d="M165 295 V415"/><path d="M285 385 V415"/>
+      <path d="M345 355 V415"/><path d="M345 205 V415"/>
+      <path d="M636 355 L606 295"/><path d="M696 325 L726 385"/>
+      <path d="M756 295 L786 355"/><path d="M816 265 L786 205"/>
+    </g>
+
+    <g fill="#3566a8" stroke="#fbfaf4" stroke-width="2">
+      <circle cx="165" cy="295" r="7"/><circle cx="285" cy="385" r="7"/>
+      <circle cx="345" cy="355" r="7"/><circle cx="345" cy="205" r="7"/>
+      <circle cx="606" cy="295" r="7"/><circle cx="726" cy="385" r="7"/>
+      <circle cx="786" cy="355" r="7"/><circle cx="786" cy="205" r="7"/>
+    </g>
+    <g fill="#7655a6">
+      <circle cx="636" cy="355" r="4.5"/><circle cx="696" cy="325" r="4.5"/>
+      <circle cx="756" cy="295" r="4.5"/><circle cx="816" cy="265" r="4.5"/>
+    </g>
+    <circle cx="74" cy="415" r="4.5" fill="#263e35"/>
+    <circle cx="516" cy="415" r="4.5" fill="#263e35"/>
+
+    <text x="62" y="461" font-size="16" font-weight="700">sum of squared gaps: 70</text>
+    <text x="504" y="461" font-size="16" font-weight="700">sum of squared gaps: 20</text>
+    <text x="237" y="500" font-size="16" fill="#526b60">Lower total squared error wins.</text>
+  </g>
+</svg>

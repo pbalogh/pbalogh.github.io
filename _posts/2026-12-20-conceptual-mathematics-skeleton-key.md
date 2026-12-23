@@ -16,6 +16,81 @@ Let's bring that experience along as we read the second edition of *Conceptual M
 
 We're not going to say that category theory is secretly TypeScript, or that its objects are the same thing as types. Programming gives us some friendly places to start. When the comparison stops helping, we'll say so and follow the mathematics.
 
+## A tiny compression problem
+
+Before we get to categories, let's try a programmer's question: **if we turn some data into a shorter code, can we get the original back?** Start with just two colors:
+
+```ts
+type Color = "red" | "blue";
+type Code = "r" | "b";
+
+const encodeColor = (color: Color): Code =>
+  color === "red" ? "r" : "b";
+
+const decodeColor = (code: Code): Color =>
+  code === "r" ? "red" : "blue";
+
+decodeColor(encodeColor("red"));  // "red"
+decodeColor(encodeColor("blue")); // "blue"
+```
+
+Each color gets its own code, so these two values survive a round trip. Now suppose our input can also be `"red-2"`, but we keep only the color when we encode it:
+
+```ts
+type Label = Color | "red-2";
+
+const encodeLabel = (label: Label): Code =>
+  label === "blue" ? "b" : "r";
+
+encodeLabel("red");   // "r"
+encodeLabel("red-2"); // "r"
+encodeLabel("blue");  // "b"
+
+decodeColor(encodeLabel("red-2")); // "red", not "red-2"
+```
+
+<figure>
+  <img src="{{ '/images/compression-lost-information.svg' | relative_url }}" alt="With two colors, red becomes r and returns to red, while blue becomes b and returns to blue. After adding red-2, both red and red-2 become r. The code r alone does not say which of the two was the original.">
+</figure>
+
+The problem isn't that `decodeColor` needs to be cleverer. It receives the same `"r"` for two different originals. With only that code, a decoder has no way to know which one to return every time. To recover the exact original, we'd need to preserve the distinction, perhaps with another code or extra data.
+
+This little code is an illustration, not a practical compression format. But the same question matters in bigger systems:
+
+- **Lossy images:** compression can discard detail. Decompression produces an image, but in general can't recover the exact original from the compressed data alone.
+- **Database migrations:** if we keep only the calendar date from a timestamp, different times can become the same date. The date alone can't tell us the original time.
+- **Logs and analytics:** a count can tell us how many requests happened, but not their individual order or details if those weren't retained elsewhere.
+
+The useful question is not just “can I write a function back?” It's **“which round trip gets me back to where I started, and for which inputs?”** Here, `encodeLabel(decodeColor(code))` gives the original code for both codes, but `decodeColor(encodeLabel(label))` can't recover every label. Those two directions can behave differently.
+
+Category theory gives us tools for asking that kind of question about maps and how they fit together. It doesn't make information reappear, but it can help us notice exactly where we stopped being able to recover it. We'll revisit this idea with tickets in [Sessions 8 and 9]({{ '/conceptual-mathematics/sections-and-idempotents/' | relative_url }}).
+
+## What else can category theory do?
+
+Information loss is just one example of a broader power: category theory helps us reason about how pieces connect, and what remains true when we combine or transform them.
+
+A few programmer-friendly examples:
+
+- **Composition:** If each pipeline stage keeps a promise, we can often establish a promise about the whole pipeline without inspecting every detail at once.
+- **Reusable patterns:** A `map` over a list, an optional value, or a tree has the same basic idea: transform the contents while preserving the surrounding structure. Functors make that shared pattern precise.
+- **Building the right thing:** Products, sums, and other constructions describe what a component does through how other components connect to it. This can help us recognize the same design in different domains.
+- **Combining data:** A database join can be understood as pairing records whose keys match, an example of a construction called a *pullback*. The same pattern appears whenever two things must agree on a shared value.
+- **Changing representations safely:** A commuting diagram expresses a practical promise: whether we transform then process, or process then transform, we get the same result. That's useful when comparing implementations or representations.
+
+The visceral payoff is less “now I can write a program I couldn't before” and more **“I can recognize the same problem in unfamiliar clothing, reuse its solution, and know exactly what must be true for it to work.”**
+
+## Can category theory help us be creative?
+
+**Yes, it can help you *see possible designs*, not just check designs you already have.** It does this by changing the questions you ask: What relationships matter? What structure should survive a transformation? Is there a smaller pattern hiding inside this problem?
+
+For example, suppose you're building a dashboard from millions of request logs. You might first imagine loading all the logs and calculating the totals. A different question suggests another design: **can I summarize each batch, then combine the summaries?**
+
+If a summary contains a request count and an error count, you can combine two summaries by adding their respective counts. Now the same idea supports streaming, parallel workers, and merging results from different servers. You've moved from “how do I process this huge list?” to “how do small summaries combine?”
+
+Those summaries and their combining operation form a *monoid*, the same kind of structure we'll explore later with step counts. Recognizing it suggests a whole family of designs, along with properties to check.
+
+It's a bit like learning perspective in drawing: it doesn't decide what to draw, but it gives you new ways to imagine and construct a scene. **Category theory won't supply the insight automatically**, and you don't need it to invent the dashboard solution. But its patterns can make promising questions and connections easier to notice.
+
 ## A familiar starting point
 
 Here's that familiar function shape:

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="465" viewBox="0 0 1000 465" role="img" aria-labelledby="title description">
+  <title id="title">When a short code loses a distinction</title>
+  <desc id="description">Initially red encodes as r and decodes to red, and blue encodes as b and decodes to blue. With the extra label red-2, both red and red-2 encode as r. The code alone cannot say which one was originally encoded. Blue still encodes as b.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="463" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="35" y="43" font-size="24" font-weight="700">A short code can lose a distinction</text>
+    <text x="35" y="71" font-size="16" fill="#526b60">Can we tell which original produced the code?</text>
+
+    <rect x="30" y="94" width="450" height="310" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="55" y="127" font-size="18" font-weight="700">Two colors, two distinct codes</text>
+    <text x="105" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#526b60">original</text>
+    <text x="252" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#526b60">code</text>
+    <text x="400" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#526b60">decoded</text>
+    <g fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M143 211 H211"/>
+      <path d="M290 211 H360"/>
+      <path d="M143 292 H211"/>
+      <path d="M290 292 H360"/>
+    </g>
+    <rect x="65" y="186" width="78" height="50" rx="15" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2"/>
+    <rect x="213" y="186" width="78" height="50" rx="15" fill="#e8f0ea" stroke="#357356" stroke-width="2"/>
+    <rect x="361" y="186" width="78" height="50" rx="15" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2"/>
+    <rect x="65" y="267" width="78" height="50" rx="15" fill="#e7eef8" stroke="#3566a8" stroke-width="2"/>
+    <rect x="213" y="267" width="78" height="50" rx="15" fill="#e8f0ea" stroke="#357356" stroke-width="2"/>
+    <rect x="361" y="267" width="78" height="50" rx="15" fill="#e7eef8" stroke="#3566a8" stroke-width="2"/>
+    <text x="104" y="217" font-size="17" font-weight="700" text-anchor="middle">red</text>
+    <text x="252" y="217" font-size="17" font-weight="700" text-anchor="middle">r</text>
+    <text x="400" y="217" font-size="17" font-weight="700" text-anchor="middle">red</text>
+    <text x="104" y="298" font-size="17" font-weight="700" text-anchor="middle">blue</text>
+    <text x="252" y="298" font-size="17" font-weight="700" text-anchor="middle">b</text>
+    <text x="400" y="298" font-size="17" font-weight="700" text-anchor="middle">blue</text>
+    <text x="55" y="372" font-size="15" font-weight="700" fill="#357356">Both originals can be recovered.</text>
+
+    <rect x="520" y="94" width="450" height="310" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="545" y="127" font-size="18" font-weight="700">Add red-2, but reuse the code r</text>
+    <text x="594" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#526b60">original</text>
+    <text x="735" y="167" font-size="14" font-weight="700" text-anchor="middle" fill="#526b60">code</text>
+    <g fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M635 198 L694 230"/>
+      <path d="M635 267 L694 241"/>
+      <path d="M635 338 H694"/>
+    </g>
+    <path d="M774 236 H827" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="545" y="177" width="90" height="44" rx="14" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2"/>
+    <rect x="545" y="245" width="90" height="44" rx="14" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2"/>
+    <rect x="545" y="316" width="90" height="44" rx="14" fill="#e7eef8" stroke="#3566a8" stroke-width="2"/>
+    <rect x="696" y="211" width="78" height="50" rx="15" fill="#e8f0ea" stroke="#357356" stroke-width="2"/>
+    <rect x="696" y="313" width="78" height="50" rx="15" fill="#e8f0ea" stroke="#357356" stroke-width="2"/>
+    <text x="590" y="205" font-size="17" font-weight="700" text-anchor="middle">red</text>
+    <text x="590" y="273" font-size="17" font-weight="700" text-anchor="middle">red-2</text>
+    <text x="590" y="344" font-size="17" font-weight="700" text-anchor="middle">blue</text>
+    <text x="735" y="242" font-size="17" font-weight="700" text-anchor="middle">r</text>
+    <text x="735" y="344" font-size="17" font-weight="700" text-anchor="middle">b</text>
+    <text x="850" y="229" font-size="15" font-weight="700">red or</text>
+    <text x="850" y="250" font-size="15" font-weight="700">red-2?</text>
+    <text x="545" y="387" font-size="15" font-weight="700" fill="#9b4935">r alone can't tell us which one.</text>
+
+    <text x="500" y="440" font-size="15" font-weight="700" text-anchor="middle">Once two inputs share a code, the code alone can't distinguish them.</text>
+  </g>
+</svg>

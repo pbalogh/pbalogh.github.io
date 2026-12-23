@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title description">
+  <title id="title">Two ways to find each parent in a family record</title>
+  <desc id="description">Two commuting squares show one part of two family records. The first square sends Ada to Bea using first parent, and A17 to B42 using first parent. The second sends Ada to Cal using second parent, and A17 to C31 using second parent. Translation h sends Ada to A17, Bea to B42, and Cal to C31. Either route for each parent gives the same ID. Other people and parent arrows are not shown.</desc>
+  <defs>
+    <marker id="parent-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="translate-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="648" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="35" y="43" font-size="25" font-weight="700">Same family, two ways to keep the record</text>
+    <text x="35" y="72" font-size="16" fill="#526b60">h translates names to IDs. Both parent relationships must still work.</text>
+
+    <rect x="28" y="95" width="944" height="236" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="50" y="124" font-size="18" font-weight="700">First parent: both routes lead to B42</text>
+    <text x="50" y="177" font-size="15" font-weight="700">Names</text>
+    <text x="50" y="275" font-size="15" font-weight="700">IDs</text>
+    <path d="M310 171 H687" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#parent-arrow)"/>
+    <path d="M310 269 H687" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#parent-arrow)"/>
+    <text x="500" y="155" font-size="15" font-weight="700" text-anchor="middle" fill="#357356">first parent</text>
+    <text x="500" y="253" font-size="15" font-weight="700" text-anchor="middle" fill="#357356">first parent</text>
+    <path d="M230 196 V242" fill="none" stroke="#3566a8" stroke-width="3" marker-end="url(#translate-arrow)"/>
+    <path d="M770 196 V242" fill="none" stroke="#3566a8" stroke-width="3" marker-end="url(#translate-arrow)"/>
+    <text x="242" y="223" font-size="14" font-weight="700" fill="#3566a8">h</text>
+    <text x="782" y="223" font-size="14" font-weight="700" fill="#3566a8">h</text>
+    <rect x="150" y="145" width="160" height="52" rx="16" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="690" y="145" width="160" height="52" rx="16" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="150" y="243" width="160" height="52" rx="16" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <rect x="690" y="243" width="160" height="52" rx="16" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="230" y="178" font-size="18" font-weight="700" text-anchor="middle">Ada</text>
+    <text x="770" y="178" font-size="18" font-weight="700" text-anchor="middle">Bea</text>
+    <text x="230" y="276" font-size="18" font-weight="700" text-anchor="middle">A17</text>
+    <text x="770" y="276" font-size="18" font-weight="700" text-anchor="middle">B42</text>
+
+    <rect x="28" y="348" width="944" height="236" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="50" y="377" font-size="18" font-weight="700">Second parent: both routes lead to C31</text>
+    <text x="50" y="430" font-size="15" font-weight="700">Names</text>
+    <text x="50" y="528" font-size="15" font-weight="700">IDs</text>
+    <path d="M310 424 H687" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#parent-arrow)"/>
+    <path d="M310 522 H687" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#parent-arrow)"/>
+    <text x="500" y="408" font-size="15" font-weight="700" text-anchor="middle" fill="#357356">second parent</text>
+    <text x="500" y="506" font-size="15" font-weight="700" text-anchor="middle" fill="#357356">second parent</text>
+    <path d="M230 449 V495" fill="none" stroke="#3566a8" stroke-width="3" marker-end="url(#translate-arrow)"/>
+    <path d="M770 449 V495" fill="none" stroke="#3566a8" stroke-width="3" marker-end="url(#translate-arrow)"/>
+    <text x="242" y="476" font-size="14" font-weight="700" fill="#3566a8">h</text>
+    <text x="782" y="476" font-size="14" font-weight="700" fill="#3566a8">h</text>
+    <rect x="150" y="398" width="160" height="52" rx="16" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="690" y="398" width="160" height="52" rx="16" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="150" y="496" width="160" height="52" rx="16" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <rect x="690" y="496" width="160" height="52" rx="16" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="230" y="431" font-size="18" font-weight="700" text-anchor="middle">Ada</text>
+    <text x="770" y="431" font-size="18" font-weight="700" text-anchor="middle">Cal</text>
+    <text x="230" y="529" font-size="18" font-weight="700" text-anchor="middle">A17</text>
+    <text x="770" y="529" font-size="18" font-weight="700" text-anchor="middle">C31</text>
+
+    <text x="500" y="620" font-size="15" font-weight="700" text-anchor="middle">One person's paths are shown; the promise applies to everyone.</text>
+  </g>
+</svg>

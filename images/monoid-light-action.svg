@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+  <title id="title">A step count acts on a light state</title>
+  <desc id="description">Two inputs feed the action: a nonnegative step count from the monoid under addition, and a starting state, off or on. The action applies flip that many times and returns a state. One step from off gives on, one step from on gives off, and two steps from off give off.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="618" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="35" y="44" font-size="25" font-weight="700">A count and a starting state go in; a state comes out</text>
+
+    <rect x="42" y="78" width="400" height="116" rx="18" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <text x="242" y="111" font-size="18" font-weight="700" text-anchor="middle">Step-count monoid</text>
+    <text x="242" y="145" font-size="20" font-weight="700" text-anchor="middle">0, 1, 2, 3, ...</text>
+    <text x="242" y="174" font-size="15" text-anchor="middle" fill="#526b60">Combine counts using ordinary addition</text>
+
+    <rect x="558" y="78" width="400" height="116" rx="18" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="758" y="111" font-size="18" font-weight="700" text-anchor="middle">Light-state set</text>
+    <text x="758" y="145" font-size="20" font-weight="700" text-anchor="middle">off, on</text>
+    <text x="758" y="174" font-size="15" text-anchor="middle" fill="#526b60">Choose a starting state</text>
+
+    <path d="M242 194 V218 H367 V240" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M758 194 V218 H633 V240" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="257" y="242" width="486" height="95" rx="18" fill="#fffefa" stroke="#357356" stroke-width="2.5"/>
+    <text x="500" y="278" font-size="20" font-weight="700" text-anchor="middle">The action: advance(flip, count, start)</text>
+    <text x="500" y="310" font-size="16" text-anchor="middle" fill="#526b60">Apply flip once per step, starting from the given state</text>
+    <path d="M500 337 V365" fill="none" stroke="#357356" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="320" y="367" width="360" height="66" rx="18" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="500" y="406" font-size="18" font-weight="700" text-anchor="middle">Result: off or on</text>
+
+    <path d="M50 461 H950" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="65" y="496" font-size="17" font-weight="700">Try it:</text>
+    <text x="175" y="496" font-size="17">1 step from off → on</text>
+    <text x="575" y="496" font-size="17">1 step from on → off</text>
+    <text x="175" y="536" font-size="17">2 steps from off → off</text>
+    <text x="65" y="585" font-size="15" font-weight="700">The count tells us how many flips; the starting state matters too.</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590" role="img" aria-labelledby="title description">
+  <title id="title">Machine and display sets, connected by their maps</title>
+  <desc id="description">X is the set of machine states: rest, wash, rinse, and spin. The endomap t sends rest to itself and cycles wash to rinse to spin to wash. Y is the set of display states: idle and busy. The endomap u leaves idle and busy unchanged. The map h goes from X to Y, sending rest to idle and each of wash, rinse, and spin to busy.</desc>
+  <defs>
+    <marker id="machine-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="display-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+    <marker id="translate-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#b65a3b"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1098" height="588" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="35" y="43" font-size="25" font-weight="700">Two sets, three maps</text>
+    <text x="35" y="70" font-size="16" fill="#526b60">Take a step in either system, or translate from machine to display.</text>
+
+    <path d="M115 158 C115 87 365 87 365 158" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#machine-arrow)"/>
+    <text x="240" y="94" font-size="17" font-weight="700" text-anchor="middle" fill="#357356">t: nextMachine</text>
+    <path d="M735 158 C735 87 985 87 985 158" fill="none" stroke="#3566a8" stroke-width="3.5" marker-end="url(#display-arrow)"/>
+    <text x="860" y="94" font-size="17" font-weight="700" text-anchor="middle" fill="#3566a8">u: nextDisplay</text>
+
+    <rect x="35" y="160" width="420" height="222" rx="20" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <text x="245" y="196" font-size="20" font-weight="700" text-anchor="middle">X: machine states</text>
+    <text x="245" y="232" font-size="18" font-weight="700" text-anchor="middle">rest, wash, rinse, spin</text>
+    <path d="M65 252 H425" stroke="#b8cfbd" stroke-width="2"/>
+    <text x="65" y="283" font-size="16" font-weight="700" fill="#357356">One machine step (t):</text>
+    <text x="65" y="313" font-size="16">rest → rest</text>
+    <text x="65" y="344" font-size="16">wash → rinse → spin → wash</text>
+
+    <rect x="645" y="160" width="420" height="222" rx="20" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="855" y="196" font-size="20" font-weight="700" text-anchor="middle">Y: display states</text>
+    <text x="855" y="232" font-size="18" font-weight="700" text-anchor="middle">idle, busy</text>
+    <path d="M675 252 H1035" stroke="#c3d3e6" stroke-width="2"/>
+    <text x="675" y="283" font-size="16" font-weight="700" fill="#3566a8">One display step (u):</text>
+    <text x="675" y="313" font-size="16">idle → idle</text>
+    <text x="675" y="344" font-size="16">busy → busy</text>
+
+    <path d="M455 263 H642" fill="none" stroke="#b65a3b" stroke-width="4" marker-end="url(#translate-arrow)"/>
+    <text x="550" y="243" font-size="17" font-weight="700" text-anchor="middle" fill="#a24a30">h</text>
+    <text x="550" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#a24a30">displayFor</text>
+
+    <rect x="35" y="414" width="1030" height="130" rx="18" fill="#fffefa" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="65" y="448" font-size="18" font-weight="700">What h sends to the display</text>
+    <text x="65" y="483" font-size="17">rest → idle</text>
+    <text x="400" y="483" font-size="17">wash → busy</text>
+    <text x="65" y="517" font-size="17">rinse → busy</text>
+    <text x="400" y="517" font-size="17">spin → busy</text>
+    <text x="35" y="572" font-size="15" font-weight="700">t stays within X; u stays within Y; h takes a state from X to Y.</text>
+  </g>
+</svg>

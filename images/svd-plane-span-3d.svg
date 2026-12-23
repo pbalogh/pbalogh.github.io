@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" role="img" aria-labelledby="title description">
+  <title id="title">Two orthogonal directions span a plane in three dimensions</title>
+  <desc id="description">A shaded plane through the origin contains two perpendicular arrows labeled v1 and v2. A right-angle marker shows they are orthogonal. A circle with a dot marks the third coordinate direction coming out of the page. Scaling and adding v1 and v2 reaches every point on the plane.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3566a8"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="518" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="42" font-size="25" font-weight="700">Two orthogonal directions span a plane in 3D</text>
+    <text x="33" y="70" font-size="16" fill="#526b60">Scale the arrows and add them to reach any point on the plane.</text>
+
+    <rect x="130" y="105" width="455" height="290" rx="4" fill="#e8f0ea" stroke="#9aafa1" stroke-width="2"/>
+    <g stroke="#cad8ce" stroke-width="1.5">
+      <path d="M220 105 V395 M310 105 V395 M400 105 V395 M490 105 V395"/>
+      <path d="M130 163 H585 M130 221 H585 M130 279 H585 M130 337 H585"/>
+    </g>
+
+    <path d="M355 250 H550" fill="none" stroke="#3566a8" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <path d="M355 250 V125" fill="none" stroke="#357356" stroke-width="4" marker-end="url(#arrow-green)"/>
+    <path d="M385 250 V220 H355" fill="none" stroke="#263e35" stroke-width="2.5"/>
+    <circle cx="355" cy="250" r="5" fill="#263e35"/>
+    <text x="325" y="278" font-size="15" font-weight="700">origin</text>
+    <text x="510" y="238" font-size="19" font-weight="700" fill="#3566a8">v1</text>
+    <text x="368" y="137" font-size="19" font-weight="700" fill="#357356">v2</text>
+    <text x="150" y="375" font-size="16" font-weight="700" fill="#526b60">plane through the origin</text>
+
+    <circle cx="660" cy="165" r="12" fill="none" stroke="#7655a6" stroke-width="2.5"/>
+    <circle cx="660" cy="165" r="3.5" fill="#7655a6"/>
+    <text x="684" y="161" font-size="17" font-weight="700" fill="#7655a6">third direction</text>
+    <text x="684" y="184" font-size="15" fill="#526b60">out of the page</text>
+    <text x="640" y="225" font-size="16" fill="#526b60">The two arrows in the</text>
+    <text x="640" y="247" font-size="16" fill="#526b60">plane give its two</text>
+    <text x="640" y="269" font-size="16" fill="#526b60">independent directions.</text>
+
+    <path d="M130 428 H750" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="130" y="466" font-size="18" font-weight="700">Any point on the plane = a · v1 + b · v2</text>
+    <text x="130" y="491" font-size="15" fill="#526b60">a and b can be any numbers, so two directions describe the whole plane.</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title description">
+  <title id="title">The rejection is the perpendicular leftover</title>
+  <desc id="description">Vector w is the diagonal from origin O to point W. Its projection goes from O along the line in the direction of v to point P. The rejection goes from P to W at a right angle to the line. The projection and rejection together make w.</desc>
+  <defs>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#7655a6"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#c65a3a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="428" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="43" font-size="25" font-weight="700">Rejection: the part left over</text>
+    <text x="33" y="72" font-size="17" fill="#526b60">projection + rejection = w</text>
+
+    <path d="M85 292 H682" fill="none" stroke="#82968a" stroke-width="3"/>
+    <path d="M120 292 H640" fill="none" stroke="#357356" stroke-width="4" marker-end="url(#arrow-green)"/>
+    <path d="M120 292 L465 118" fill="none" stroke="#3566a8" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M120 292 H465" fill="none" stroke="#7655a6" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+    <path d="M465 292 V118" fill="none" stroke="#c65a3a" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-orange)"/>
+    <path d="M465 268 H441 V292" fill="none" stroke="#526b60" stroke-width="2.5"/>
+
+    <circle cx="120" cy="292" r="5" fill="#263e35"/>
+    <circle cx="465" cy="292" r="6" fill="#7655a6"/>
+    <circle cx="465" cy="118" r="5" fill="#3566a8"/>
+    <text x="101" y="322" font-size="17" font-weight="700">O</text>
+    <text x="278" y="188" font-size="21" font-weight="700" fill="#3566a8">w</text>
+    <text x="645" y="285" font-size="19" font-weight="700" fill="#357356">v</text>
+    <text x="260" y="326" font-size="18" font-weight="700" fill="#7655a6">projᵥ(w)</text>
+    <text x="486" y="161" font-size="19" font-weight="700" fill="#c65a3a">rejᵥ(w)</text>
+    <text x="477" y="111" font-size="15" fill="#526b60">tip of w</text>
+    <text x="448" y="319" font-size="17" font-weight="700" fill="#7655a6">P</text>
+    <text x="92" y="378" font-size="16" fill="#526b60">The rejection meets the v-line at a right angle.</text>
+  </g>
+</svg>

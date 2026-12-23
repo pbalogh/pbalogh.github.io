@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="590" viewBox="0 0 980 590" role="img" aria-labelledby="title description">
+  <title id="title">Applying r and then s gives the normalize map</title>
+  <desc id="description">Three columns show the sets B, A, and B. The map r sends red to red, blue to blue, and green to red. The map s includes red and blue back into B. Green therefore follows green to red to red; red and blue stay fixed. The green state in the final B is not reached.</desc>
+  <defs>
+    <marker id="arrow-gray" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#82968a"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#c65a3a"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#357356"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="588" rx="26" fill="#fbfaf4" stroke="#d7e1d9" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" fill="#263e35">
+    <text x="32" y="42" font-size="25" font-weight="700">First r, then s: the composite is normalize</text>
+    <text x="33" y="70" font-size="16" fill="#526b60">r sends green to red; s includes red and blue back into B.</text>
+
+    <text x="140" y="122" text-anchor="middle" font-size="18" font-weight="700">B before r</text>
+    <text x="460" y="122" text-anchor="middle" font-size="18" font-weight="700">A after r</text>
+    <text x="780" y="122" text-anchor="middle" font-size="18" font-weight="700">B after s</text>
+    <text x="300" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#526b60">r</text>
+    <text x="620" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#357356">s</text>
+
+    <path d="M195 180 L405 220" fill="none" stroke="#82968a" stroke-width="3" marker-end="url(#arrow-gray)"/>
+    <path d="M195 280 L405 225" fill="none" stroke="#c65a3a" stroke-width="3.5" marker-end="url(#arrow-orange)"/>
+    <path d="M195 390 H405" fill="none" stroke="#82968a" stroke-width="3" marker-end="url(#arrow-gray)"/>
+    <path d="M515 220 H725" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+    <path d="M515 390 H725" fill="none" stroke="#357356" stroke-width="3.5" marker-end="url(#arrow-green)"/>
+
+    <rect x="85" y="150" width="110" height="60" rx="30" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <rect x="85" y="250" width="110" height="60" rx="30" fill="#e8f0ea" stroke="#357356" stroke-width="2.5"/>
+    <rect x="85" y="360" width="110" height="60" rx="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="140" y="187" text-anchor="middle" font-size="18" font-weight="700" fill="#9b4935">red</text>
+    <text x="140" y="287" text-anchor="middle" font-size="18" font-weight="700" fill="#357356">green</text>
+    <text x="140" y="397" text-anchor="middle" font-size="18" font-weight="700" fill="#3566a8">blue</text>
+
+    <rect x="405" y="190" width="110" height="60" rx="30" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <rect x="405" y="360" width="110" height="60" rx="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <text x="460" y="227" text-anchor="middle" font-size="18" font-weight="700" fill="#9b4935">red</text>
+    <text x="460" y="397" text-anchor="middle" font-size="18" font-weight="700" fill="#3566a8">blue</text>
+
+    <rect x="725" y="190" width="110" height="60" rx="30" fill="#f6e8e4" stroke="#c65a3a" stroke-width="2.5"/>
+    <rect x="725" y="360" width="110" height="60" rx="30" fill="#e7eef8" stroke="#3566a8" stroke-width="2.5"/>
+    <rect x="725" y="460" width="110" height="60" rx="30" fill="#f1f0eb" stroke="#a9b1aa" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <text x="780" y="227" text-anchor="middle" font-size="18" font-weight="700" fill="#9b4935">red</text>
+    <text x="780" y="397" text-anchor="middle" font-size="18" font-weight="700" fill="#3566a8">blue</text>
+    <text x="780" y="497" text-anchor="middle" font-size="18" font-weight="700" fill="#82968a">green</text>
+    <text x="850" y="495" font-size="15" fill="#526b60">not reached</text>
+
+    <path d="M32 540 H948" stroke="#d7e1d9" stroke-width="2"/>
+    <text x="40" y="570" font-size="16" font-weight="700">green → red → red; red and blue stay fixed. Repeating the composite changes nothing.</text>
+  </g>
+</svg>
