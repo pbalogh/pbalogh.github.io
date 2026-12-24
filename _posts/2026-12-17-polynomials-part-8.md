@@ -34,6 +34,8 @@ The same thing happens at 5 and 6. One of the factors is zero, so the extra thin
 
 We have a different polynomial, but it gives us the same answers at all three points!
 
+The new function isn't the same everywhere. For example, at x = 0, the extra piece is $$(-2)(-5)(-6)=-60$$. So there it gives an answer 60 less than $$p(0)$$, even though it agrees with $$p$$ at our three chosen inputs.
+
 In fact, we can multiply that extra thing by 2, or 100, or any other number, and it will still disappear at our three inputs.
 
 So if someone says, “There's only one polynomial through those three points,” the answer is: **not so fast**.
@@ -41,6 +43,8 @@ So if someone says, “There's only one polynomial through those three points,�
 ## There's a Limit
 
 Our original three-point polynomial has degree at most 2. That means no power of x higher than 2 survives once we simplify it.
+
+The “at most” part is important. A line counts too: its highest power is 1, which is no more than 2. A constant counts as well. We're setting a ceiling, not demanding an x-squared term.
 
 The extra thing we just added has three x-containing factors. When we multiply them out, we get an x-cubed term. So our new polynomial has degree 3.
 
@@ -118,7 +122,13 @@ Why?
 
 When a polynomial is zero at a number, you can factor out “x minus that number.” For example, if it is zero at 2, it has an x - 2 factor.
 
+Why should that be true? Polynomial division gives us a quotient and a remainder. If we divide by $$x-2$$, the remainder is just a number, so we can write the original polynomial as $$(x-2) * (\text{quotient}) + \text{remainder}$$.
+
+Now put in 2. The part with $$x-2$$ becomes zero, leaving only the remainder. If 2 is a root, the original polynomial gives zero there, so the remainder must be zero too. That leaves $$x-2$$ as a factor.
+
 If it's also zero at a different number, say 5, it must have an x - 5 factor too. A third different root gives us a third factor.
+
+And the second root belongs to the remaining quotient: at x = 5, the first factor, $$x-2$$, is 3, not zero. So for the whole product to be zero, the quotient must be zero there. We can repeat the argument for the next distinct root.
 
 But a nonzero polynomial with those three factors has degree at least 3. It can't also have degree at most 2.
 

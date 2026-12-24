@@ -40,6 +40,8 @@ So the outside gives us 7, while the fraction decides whether this piece is swit
 
 Not off *everywhere else*, mind you. We only arranged for it to be zero at 5 and 6. Give it some other input, and it can give you something other than 0 or 7.
 
+That distinction matters. We're building a polynomial that passes through our chosen points, not a little guard who checks IDs and refuses every other input.
+
 ## Let's Add a Fourth Point
 
 Suppose we also want the function to take 7 and give us 4.
@@ -71,6 +73,8 @@ $$(x - 5)(x - 6)(x - 7)$$
 
 When x is 5, the first part is zero. When x is 6, the second part is zero. And when x is 7, the third part is zero. In each case, the whole thing is zero.
 
+What about x = 2, the input this piece actually cares about? None of those three factors is zero. Good! We still have something we can turn into 1.
+
 ## Fix the Bottom
 
 We can't just leave the bottom as it was. We've added another thing to the top, so the top and bottom won't match when x is 2 anymore.
@@ -86,6 +90,8 @@ $$\frac{(x - 5)(x - 6)(x - 7)}{(2 - 5)(2 - 6)(2 - 7)}$$
 When x is 2, the top and bottom are identical, so the fraction is 1.
 
 When x is 5, 6, or 7, the top is zero.
+
+If you'd like to see the actual number on the bottom, it's $$(-3)(-4)(-5)=-60$$. That's not a problem. A negative number divided by that same negative number is still 1.
 
 Multiply by the output we want for 2, and our revised first piece is:
 
@@ -113,6 +119,8 @@ $$4 * \frac{(x - 2)(x - 5)(x - 6)}{(7 - 2)(7 - 5)(7 - 6)}$$
 
 See the resemblance? The numbers have changed, but the instructions haven't.
 
+For the first piece, 2 was the input we kept, so 5, 6, and 7 made the zeroes. For this piece, we're keeping 7, so 2, 5, and 6 make the zeroes. Same job, different employee.
+
 ## The Instructions
 
 For each point in our list:
@@ -129,3 +137,5 @@ There's one detail in step 2 worth stopping for: **every other input**. When we'
 The inputs must all be different, too. Otherwise one of the numbers on the bottom would be zero, and division by zero would stop this whole plan.
 
 We're very close to something a programmer can work with. We have a list of points, and for each point, we go through the list again to find the other inputs. That sounds suspiciously like a loop inside another loop.
+
+The outside loop asks, “Which piece am I making?” The inside loop asks, “Which other inputs should make this piece zero?” Once the inside loop has finished, we add the piece to our answer and let the outside loop pick the next one.

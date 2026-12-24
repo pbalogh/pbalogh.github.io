@@ -24,6 +24,8 @@ Each pair is an input and the output we want for that input.
 
 We're going to write a function that takes those points and an x value, and evaluates the interpolating polynomial at that x.
 
+“Evaluates” just means **puts the x value into the polynomial and works out the answer**. If evaluating a restaurant menu worked this way, we'd put in “lunch” and get back a sandwich.
+
 So if we ask for x = 2, we should get 7. If we ask for x = 5, we should get 11.
 
 There's an important distinction here: this function will give us an **answer for one x**. It won't print a polynomial or give us a list of coefficients. That's a different, and slightly bigger, programming job.
@@ -109,6 +111,10 @@ After the inner loop, `weight` is the product of all those fractions. At the cur
 
 At inputs that aren't in our list, it can have other values. We're not flipping an actual on/off switch, even if that's a useful way to think about what happens at our chosen points.
 
+For example, while making the piece for input 2 and evaluating at x = 3, the two fractions are $$(3-5)/(2-5)$$ and $$(3-6)/(2-6)$$. Those are $$2/3$$ and $$3/4$$, so `weight` is $$1/2$$. The piece contributes $$7 * 1/2 = 3.5$$.
+
+We didn't ask this piece to be either 0 or 1 at x = 3. Those special values were for our *chosen* inputs.
+
 ## Add the Current Piece
 
 Once the inner loop finishes, we multiply `weight` by the output we want for the current point:
@@ -175,6 +181,8 @@ print(interpolate_at(points, 3))  # 10.5
 ```
 
 That's the value of this interpolating polynomial at 3. We didn't specify it directly, but once we chose our points and this recipe, we had a function we could evaluate there too.
+
+Want to see where 10.5 comes from? At x = 3, the three pieces contribute 3.5, 11, and -4. Add them: 3.5 + 11 - 4 = 10.5. A piece can even be negative between our chosen inputs, nobody told it otherwise.
 
 One programming detail: Python's `/` uses floating-point division for these integer inputs. For larger or less convenient numbers, the answers can have small rounding errors. If we need exact fractional arithmetic, Python's `fractions.Fraction` is one option.
 

@@ -24,6 +24,8 @@ $$f(x) = s + ax + bx^2 \pmod 7$$
 
 The secret is s, because when x is zero, both of the other terms disappear.
 
+The letters a and b are the two coefficients, the numbers multiplying x and x-squared. Each time we share a secret, we choose them and use the resulting polynomial to make the shares.
+
 We choose a and b independently and uniformly from 0 through 6. That includes zero. We don't insist that b be nonzero, even though that means an individual polynomial might happen to be simpler than degree 2.
 
 Why allow that? Because ruling out a coefficient changes the possibilities an observer has to consider. For the secrecy argument below, every pair of coefficients needs to be equally likely.
@@ -48,6 +50,8 @@ So our first three points are:
 
 The two outputs that happen to be 4 aren't a problem. The **inputs** are the things that must be different.
 
+It's like two houses having the same paint color. We can still tell the houses apart by their addresses. Here the input is the address, and the output is the color.
+
 We can make more points and give one to each person. On this seven-number clock, we have six nonzero inputs available: 1 through 6. We don't give out x = 0, because its output is the secret itself!
 
 ## Three People Come Together
@@ -58,17 +62,25 @@ The fraction part for the first point, evaluated at zero, is:
 
 $$\frac{(0 - 2)(0 - 3)}{(1 - 2)(1 - 3)} \equiv 3 \pmod 7$$
 
+The top is $$(-2)(-3)=6$$, and the bottom is $$(-1)(-2)=2$$. On our clock, 6 divided by 2 is 3, because $$2 * 3 = 6$$.
+
 For the second point, it's:
 
 $$\frac{(0 - 1)(0 - 3)}{(2 - 1)(2 - 3)} \equiv 4 \pmod 7$$
+
+This top is 3, and the bottom is -1, which wraps to 6. What times 6 gives 3 on our clock? It's 4: $$6 * 4 = 24$$, which wraps to 3.
 
 And for the third:
 
 $$\frac{(0 - 1)(0 - 2)}{(3 - 1)(3 - 2)} \equiv 1 \pmod 7$$
 
+Here the top and bottom are both 2, so the answer is 1.
+
 Those divisions mean multiplication by modular inverses, just as in Part 9. Multiply each result by its point's output and add:
 
 $$6 * 3 + 4 * 4 + 4 * 1 = 38 \equiv 3 \pmod 7$$
+
+The numbers 3, 4, and 1 are the weights for the first, second, and third shares. Each share gets its own weight, then we add the weighted outputs. We only need the answer on our clock, so 38 wraps around to 3.
 
 There's our secret!
 
@@ -84,6 +96,8 @@ Imagine two people have shares at two different nonzero inputs. Pick any secret 
 
 Exactly one polynomial of degree at most 2 passes through those three points on our prime-sized clock.
 
+In other words, the two people can say, “If the secret were 0, here's the polynomial that would fit. If it were 1, here's another.” The same goes for each of the seven possible secrets. The shares fit every one of those possibilities.
+
 Our construction chooses every possible pair of coefficients with the same probability. So for *each* candidate secret, exactly one equally likely coefficient pair fits the two observed shares. The shares don't favor one secret over another.
 
 The same conclusion holds for one share, and it depends on choosing both coefficients uniformly and independently. It isn't enough to pick numbers that merely “look random.”
@@ -97,6 +111,8 @@ For a threshold of k people:
 3. Use them to make a polynomial of degree at most k - 1.
 4. Give out points at distinct nonzero inputs.
 5. Any k valid shares can interpolate the value at zero.
+
+Here “threshold” is just the minimum number of shares needed for this reconstruction, assuming they're valid and have different inputs. On our little clock we have only six nonzero inputs, so we can't hand out more than six distinct shares using this particular setup.
 
 The privacy argument extends too: fewer than k shares leave every possible secret compatible with the same number of equally likely coefficient choices.
 

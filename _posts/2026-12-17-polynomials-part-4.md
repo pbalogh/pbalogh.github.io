@@ -28,6 +28,10 @@ For 5: 0 + 11 = 11.
 
 The zeroes were doing a lot of work there. Each piece could give us its answer without messing up the other piece's answer.
 
+Think of each piece as having its own turn to talk. The piece for 2 says “7” when we ask about 2, and “nothing to add” when we ask about 5. The piece for 5 does the opposite.
+
+We're going to keep that arrangement. We're just inviting one more piece to the conversation.
+
 ## One More Point
 
 Now let's say we want a third point:
@@ -51,6 +55,8 @@ That's not 8.
 > No kidding, dumbass!
 
 We didn't ask our function to give us 8 for 6. We only told it what to do for 2 and 5, and it did exactly that.
+
+And just to be clear, $$37/3$$ is the output we *got*, not an error message. It's about 12.33, which is a perfectly respectable number. It's just not the 8 we wanted.
 
 But now we have a new requirement. Can we adjust our approach so that all three points work?
 
@@ -114,6 +120,8 @@ If x is 6, the second part is 0. And anything times 0 is also 0.
 
 > No kidding, dumbass!
 
+Notice that we don't need *both* parentheses to become zero. Either one is enough. A single zero in a multiplication makes the whole product zero.
+
 That's two requirements taken care of. But we still need this piece to do something useful when x is 2.
 
 ## Make It Give Us One
@@ -133,6 +141,8 @@ $$\frac{(x - 5)(x - 6)}{(2 - 5)(2 - 6)}$$
 Now look at what happens when x is 2. The top and bottom are the same:
 
 $$\frac{(2 - 5)(2 - 6)}{(2 - 5)(2 - 6)} = 1$$
+
+This is the same idea as $$12/12=1$$. The bottom isn't changing along with x, it's the fixed number 12. We wrote it in a longer way so we could see where it came from.
 
 And our zeroes are still there. When x is 5 or 6, the top is 0, and 0 divided by our nonzero bottom is still 0.
 
@@ -247,6 +257,8 @@ Each top is two things containing x multiplied together. If we multiply them out
 We *could* multiply everything out and collect those terms. But leaving the pieces as they are makes it much easier to see why the function gives us the answers we wanted.
 
 This is a quadratic polynomial, meaning its highest power of x is 2. That's different from our earlier polynomial, which had no power of x higher than 1 and gave us a line.
+
+For example, the first numerator becomes $$x^2-11x+30$$. The other pieces can be expanded the same way. Their x-squared terms *could* cancel when we add them, so seeing x-squared in each piece isn't enough on its own to guarantee a quadratic. For these particular three points, though, they don't cancel.
 
 ## The Pattern
 

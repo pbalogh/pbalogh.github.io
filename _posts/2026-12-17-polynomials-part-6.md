@@ -46,6 +46,8 @@ That big symbol is the capital Greek letter sigma. Think of it as saying **add u
 
 The bottom says to start with i equal to 1. The top says to go through 3. The i on the right says what to add each time.
 
+The letter i isn't a special number here. It's just a name for the counter, like `number` in our Python loop. We could call it j or k, as long as we used the same name consistently.
+
 So we add:
 
 $$1 + 2 + 3$$
@@ -93,6 +95,8 @@ $$\prod_{i=1}^{3} i$$
 That's a capital Greek pi. It means **multiply the things that follow**.
 
 It's a different use of the letter pi from the number approximately equal to 3.14. Here, the big symbol is telling us to multiply a collection of things.
+
+Same Greek letter, different job. The capital $$\prod$$ is our multiplication instruction; the familiar little $$\pi$$ is the circle number.
 
 The bottom, top, and expression on the right have the same jobs they had for sigma. Start i at 1, go through 3, and use i each time. The difference is that we multiply the results instead of adding them.
 
@@ -148,6 +152,8 @@ While we're making that piece, we'll use a different letter, j, to visit each of
 
 For our first piece, i is 1. The inner loop visits j = 2 and j = 3, but skips j = 1.
 
+Think of i as a sticky note saying “I'm building the piece for 2.” We leave that note alone while j checks the other inputs, 5 and 6. Only when that piece is finished do we move the sticky note to the next point.
+
 Here's the job for each of those visits:
 
 $$\frac{x - x_j}{x_i - x_j}$$
@@ -158,9 +164,13 @@ When j is 2, we get:
 
 $$\frac{x - x_2}{x_1 - x_2}$$
 
+Our first input is 2 and our second input is 5, so that's $$\frac{x-5}{2-5}$$.
+
 When j is 3, we get:
 
 $$\frac{x - x_3}{x_1 - x_3}$$
+
+And that's $$\frac{x-6}{2-6}$$. No new recipe snuck in while we were looking at the letters.
 
 Multiply those two fractions and we have the fraction part of our first piece.
 
@@ -212,6 +222,8 @@ That's the same recipe we've been using. The symbols haven't changed the job. Th
 The 3 in our formula came from the number of points in our example. If we have a different number of points, we can call that number n and use n in both places where we stopped at 3.
 
 The outer job still makes and adds one piece per point. The inner job still multiplies one fraction per *other* point.
+
+For example, with four points, i gets four turns. During each turn, j visits the other three points. With ten points, i gets ten turns and j visits nine other points each time. The number of turns changes; the jobs don't.
 
 Our inputs still need to be different, so none of the denominators are zero. And if there's only one point, there are no other points to multiply over: we treat that empty product as 1, leaving the point's output as our constant polynomial.
 

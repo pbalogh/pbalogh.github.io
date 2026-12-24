@@ -32,6 +32,8 @@ $$5 + 4 \equiv 2 \pmod 7$$
 
 The symbol means the two sides have the same remainder when divided by 7.
 
+If that notation is new, read $$\equiv$$ as “lands on the same clock number as,” and read “mod 7” as “on our seven-number clock.” We're not claiming 9 and 2 are the same ordinary number.
+
 We can add, subtract, and multiply this way. For this post, whenever we say the answer is a number from 0 to 6, we mean its clock value.
 
 ## Put the Secret at Zero
@@ -43,6 +45,8 @@ We'll make a line with 3 as its value when x is 0:
 $$f(x) = 3 + 2x \pmod 7$$
 
 The 2 is a coefficient we've chosen for this demonstration. In a real run of the scheme, it has to be chosen randomly, as we'll discuss below.
+
+“Coefficient” just means the number multiplying x. And we're putting the secret at zero because the x part disappears there: $$3 + 2 * 0 = 3$$.
 
 Let's calculate a couple of points.
 
@@ -59,6 +63,8 @@ $$3 + 2 * 2 = 7 \equiv 0 \pmod 7$$
 So another point is (2, 0).
 
 We give one point to each person. The x value goes with the output, because without it we don't know which input produced that output.
+
+Let's give (1, 5) to one person and (2, 0) to the other. Each pair is a **share**, a piece of information we're handing out. Neither person gets a little copy of the secret hidden inside a box.
 
 ## Can We Get Back to Zero?
 
@@ -107,6 +113,8 @@ The answer is 2, because 6 times 2 is 12.
 On our clock, we can ask the same kind of question: “what can I multiply by 6 to get 5, *after wrapping around*?”
 
 We could try each clock number until we find one. But there's a trick that works more generally.
+
+One warning before we go on: clock arithmetic doesn't always let us divide by every number. Here our clock has a prime number of positions, and we'll only divide by nonzero values. That gives the denominators we're using an inverse.
 
 Remember that multiplying by 1 leaves a number alone. So let's look for a clock number that turns 6 into 1 when we multiply them.
 
@@ -167,6 +175,8 @@ The other possible secrets work the same way, using a coefficient chosen modulo 
 Here's the crucial part: the coefficient must be chosen **uniformly at random** from all seven clock values, including zero, independently of the secret. Then, for this one share, every possible secret is compatible with exactly one equally likely coefficient. The share alone doesn't favor one possible secret over another.
 
 If we chose coefficients with a bias, or ruled out zero, that argument would no longer work as stated.
+
+This doesn't mean the person must *believe* all seven secrets were equally likely before receiving a share. It means this share, by itself, doesn't give them a reason to change those beliefs: for any particular secret, the observed share was equally likely.
 
 ## Why So Fussy About the Clock?
 
