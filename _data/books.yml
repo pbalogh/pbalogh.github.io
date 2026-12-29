@@ -1,6 +1,6 @@
 # `series` values connect book sections to the series on posts.
 # Set `book` explicitly in a post when it belongs to a book other than the default in _config.yml.
-# Add a matching page in books/ when adding a book.
+# Add a matching page in books/ when a book has notes. Upcoming books need no page yet.
 - id: programmers-introduction-to-mathematics
   title: "A Programmer's Introduction to Mathematics"
   author: Jeremy Kun
@@ -77,3 +77,19 @@
       series: Abstract Algebra Cyclic Groups
     - title: Permutation Groups
       series: Abstract Algebra Permutations
+- id: category-theory-for-programmers
+  title: "Category Theory for Programmers"
+  author: Bartosz Milewski
+  upcoming: true
+- id: seven-sketches-in-compositionality
+  title: "Seven Sketches in Compositionality"
+  author: Brendan Fong and David I. Spivak
+  upcoming: true
+- id: visual-group-theory
+  title: "Visual Group Theory"
+  author: Nathan Carter
+  upcoming: true
+- id: introduction-to-operad-theory
+  title: "An Introduction to Operad Theory"
+  author: Saima Samchuck-Schnarch
+  upcoming: true

@@ -7,6 +7,12 @@
     <a href="{{ book_url | relative_url }}">{{ book.title | escape }}</a>
     {% if book.author %}<span class="book-author">by {{ book.author | escape }}</span>{% endif %}
   </li>
+    {% elsif book.upcoming %}
+  <li id="{{ book.id | slugify }}-heading">
+    <span class="book-title">{{ book.title | escape }}</span>
+    {% if book.author %}<span class="book-author">by {{ book.author | escape }}</span>{% endif %}
+    <span class="book-upcoming">Upcoming</span>
+  </li>
     {% endif %}
   {% endfor %}
 </ul>

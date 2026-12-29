@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Polynomials, Part 10'
-date: 2026-12-18 09:37:00 -0500
+date: 2026-12-18 09:36:59 -0500
 intro: Sharing a secret when three people must work together.
 series: Polynomials
 ---

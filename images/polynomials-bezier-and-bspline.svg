@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" role="img" aria-labelledby="title description">
+  <title id="title">A Bézier curve and a quadratic B-spline</title>
+  <desc id="description">A quadratic Bézier curve bends toward its middle control point. A two-piece quadratic B-spline follows four control points and joins smoothly at their middle pair's midpoint.</desc>
+  <rect x="1" y="1" width="678" height="348" rx="18" fill="#faf9f4" stroke="#d7e3da" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#263e35">
+    <text x="30" y="35" font-size="19" font-weight="700">Quadratic Bézier</text>
+    <text x="362" y="35" font-size="19" font-weight="700">Quadratic B-spline</text>
+    <path d="M60 290 L170 70 L280 290 M373 290 L443 110 L513 110 L583 290" fill="none" stroke="#9caaa2" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M60 290 Q170 70 280 290 M373 290 Q443 110 478 110 Q513 110 583 290" fill="none" stroke="#36795e" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#3468a6">
+      <circle cx="60" cy="290" r="5"/><circle cx="170" cy="70" r="5"/><circle cx="280" cy="290" r="5"/>
+      <circle cx="373" cy="290" r="5"/><circle cx="443" cy="110" r="5"/><circle cx="513" cy="110" r="5"/><circle cx="583" cy="290" r="5"/>
+    </g>
+    <g fill="#a1516b"><circle cx="170" cy="180" r="5"/><circle cx="478" cy="110" r="5"/></g>
+    <g font-size="13">
+      <text x="37" y="313">(0,0)</text><text x="147" y="59">(2,4)</text><text x="266" y="313">(4,0)</text>
+      <text x="180" y="184">(2,2)</text>
+      <text x="350" y="313">(0,0)</text><text x="420" y="99">(2,4)</text><text x="496" y="99">(4,4)</text><text x="569" y="313">(6,0)</text>
+      <text x="458" y="135">M (3,4)</text>
+    </g>
+  </g>
+</svg>

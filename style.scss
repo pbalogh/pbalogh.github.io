@@ -383,8 +383,19 @@ pre {
   margin: 0;
   padding: 0;
   li { border-bottom: 1px solid #dfe5df; padding: 1rem 0; }
-  a { display: block; font-family: $helveticaNeue; font-weight: 600; }
+  a, .book-title { display: block; font-family: $helveticaNeue; font-weight: 600; }
   .book-author { display: block; margin-top: .3rem; }
+  .book-upcoming {
+    background: #e8f0ea;
+    border-radius: .25rem;
+    color: #176253;
+    display: inline-block;
+    font: 700 .7rem/1.4 $helveticaNeue;
+    letter-spacing: .06em;
+    margin-top: .5rem;
+    padding: .2rem .5rem;
+    text-transform: uppercase;
+  }
 }
 .book-section + .book-section { margin-top: 2rem; }
 .home-intro h1 { font-size: 2.5rem; letter-spacing: -.035em; margin: .45em 0; }

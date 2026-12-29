@@ -43,6 +43,8 @@ Put their answers together and we get a map $$p:X\to A\times B$$:
 
 $$p(x)=(c(x),s(x)).$$
 
+In other words, we can make a tile for a position by asking both functions about that same position and putting their answers into a tuple. If `c(position)` gives `"red"` and `s(position)` gives `"square"`, then `p(position)` gives `["red", "square"]`. Here the functions take a **position** as their input; the tuple they produce represents the tile at that position.
+
 If we take the color back out, we get $$c$$. If we take the shape out, we get $$s$$. In symbols, $$\pi_A\circ p=c$$ and $$\pi_B\circ p=s$$.
 
 And there's only one map into this product that gives us those two answers at every position. That's the interesting part: two maps with the same domain (functions with the same argument type) fit together into one map of pairs (`[element, element]` tuples), and the projections let us recover both maps.

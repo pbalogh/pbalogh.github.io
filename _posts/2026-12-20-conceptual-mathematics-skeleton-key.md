@@ -79,6 +79,23 @@ A few programmer-friendly examples:
 
 The visceral payoff is less “now I can write a program I couldn't before” and more **“I can recognize the same problem in unfamiliar clothing, reuse its solution, and know exactly what must be true for it to work.”**
 
+## Is there a catalog of patterns?
+
+Yes! There's a large collection of reusable constructions and theorems, though not one canonical “Gang of Four” catalog. The connection to design patterns is real: each pattern describes a recurring problem, a way to build a solution, and conditions under which it works.
+
+| If your problem looks like... | A pattern to investigate |
+|---|---|
+| “I need to combine independent summaries.” | **Monoids:** summarize chunks and combine the results. Associativity lets you regroup work; changing order also requires commutativity. |
+| “I need to bring records together when their keys agree.” | **Pullbacks:** construct matching pairs, as in a set-based inner join. |
+| “A value can be one of several different kinds.” | **Coproducts:** represent alternatives with tags, then handle each case. |
+| “I need to transform values without changing their container's shape.” | **Functors:** capture the shared idea behind mapping over lists, optional values, and other structures. |
+
+These aren't necessarily discoveries unique to category theory. Its contribution is a language for recognizing the common structure, plus laws and theorems you can carry between settings. You still have to check that your particular situation satisfies the assumptions.
+
+Two useful starting points are [*Category Theory for Programmers*](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/), which connects the ideas to programming, and [*Seven Sketches in Compositionality*](https://arxiv.org/abs/1803.05316), which explores applications including databases, circuits, and dynamical systems.
+
+The selling point: **learn to recognize a problem's shape, and you gain access to a library of patterns, along with reasons they work.**
+
 ## Can category theory help us be creative?
 
 **Yes, it can help you *see possible designs*, not just check designs you already have.** It does this by changing the questions you ask: What relationships matter? What structure should survive a transformation? Is there a smaller pattern hiding inside this problem?
