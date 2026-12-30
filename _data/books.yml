@@ -77,6 +77,12 @@
       series: Abstract Algebra Cyclic Groups
     - title: Permutation Groups
       series: Abstract Algebra Permutations
+- id: p-adic-numbers
+  title: "p-adic Numbers: An Introduction"
+  author: Fernando Q. Gouvêa
+  sections:
+    - title: Getting Started
+      series: p-adic Numbers Getting Started
 - id: category-theory-for-programmers
   title: "Category Theory for Programmers"
   author: Bartosz Milewski

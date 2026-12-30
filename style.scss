@@ -435,6 +435,15 @@ pre {
 .post-intro { color: #596a64; font-size: 1.1em; }
 .post blockquote { border-color: #9eb4a7; color: #52635c; font-size: 1em; }
 .post .entry { overflow-wrap: break-word; }
+.post .entry table {
+  display: block;
+  margin: 1.5em 0;
+  max-width: 100%;
+  overflow-x: auto;
+
+  th, td { padding: .35em .8em; }
+  th { font-weight: bold; }
+}
 .MathJax_Display { overflow-x: auto; overflow-y: hidden; }
 .date { font: .85rem $helveticaNeue; margin-top: 3rem; }
 .post-navigation {
